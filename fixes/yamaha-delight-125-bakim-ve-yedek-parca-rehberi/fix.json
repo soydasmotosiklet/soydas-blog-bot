@@ -3,13 +3,7 @@
   "provider": "gemini",
   "coverCredit": "",
   "images": {
-    "cover": "cover.jpg",
-    "inline": "inline.jpg"
+    "cover": "cover.jpg"
   },
-  "createdAt": "2026-11-26T22:50:14.648Z",
-  "inlineCredit": "",
-  "inlineSize": {
-    "width": 1080,
-    "height": 675
-  }
+  "createdAt": "2026-11-30T22:20:59.792Z"
 }
