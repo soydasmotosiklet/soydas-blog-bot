@@ -108,7 +108,8 @@ async function main() {
       const list = JSON.parse(fs.readFileSync(arg('file') || 'gorsel-listesi.json', 'utf8'));
       const only = arg('only');
       let ok = 0;
-      for (const item of list.filter((x) => !only || x.slug === only)) {
+      const onlySet = only ? new Set(only.split(',').map((x) => x.trim())) : null;
+      for (const item of list.filter((x) => !onlySet || onlySet.has(x.slug))) {
         const fj = path.join('fixes', item.slug, 'fix.json');
         if (!arg('force') && fs.existsSync(fj) && JSON.parse(fs.readFileSync(fj, 'utf8')).provider === 'gemini') { console.log('Zaten hazır, atlandı:', item.slug); continue; }
         try { await refreshOne(item); ok++; } catch (e) { console.log('✗', item.slug, e.message); }
