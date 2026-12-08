@@ -121,17 +121,84 @@ export async function makePhotos(post, productBufs = [], log = console.log, { sa
   return { coverPhoto, coverBuf, inlinePhoto, inlineBuf };
 }
 
-// Haftada 2 yazı garantisi: Salı/Cuma çalışması yalnızca bir önceki günün (Pzt/Per) yazısı
-// çıkmadıysa (kalite eşiğini geçemediyse ya da iş çalışmadıysa) yeni taslak üretir.
-export function catchUpNeeded(now = new Date()) {
-  const tr = new Date(now.getTime() + 3 * 3600e3);
-  const dow = tr.getUTCDay(); // 0 Pazar … 6 Cumartesi
-  if (![2, 5].includes(dow)) return true; // Pzt/Per normal gün
-  const since = now.getTime() - 36 * 3600e3;
-  const published = readJson(STATE, []).some((p) => Date.parse(p.publishedAt) >= since);
-  const approved = listDrafts().some((d) => d.approved && Date.parse(d.createdAt) >= since);
-  return !(published || approved);
+// ── Yayın kuyruğu ──────────────────────────────────────────────────────────
+// Yazılar yayın gününden ÖNCE hazırlanıp sıraya girer (GitHub'ın zamanlayıcı gecikmeleri
+// artık yayını kaydırmaz). Her Pazartesi ve Perşembe sıradaki TEK yazı "onaylı" yapılır;
+// tarayıcı eklentisi onaylı yazıyı 09:00'dan itibaren ikas'a ekler.
+export const SLOT_DAYS = [1, 4]; // Pazartesi, Perşembe (Türkiye saati)
+export const QUEUE_TARGET = 2; // en az bu kadar yazı hazır beklesin
+const RELEASE_STATE = path.join(ROOT, 'state', 'release.json');
+const trTime = (d = new Date()) => new Date(d.getTime() + 3 * 3600e3); // UTC alanları = TR saati
+export const trDay = (d = new Date()) => trTime(d).toISOString().slice(0, 10);
+
+/** Bugün veya önceki en yakın yayın günü (YYYY-MM-DD, TR). */
+export function latestSlot(now = new Date()) {
+  const t = trTime(now);
+  for (let i = 0; i < 7; i++) {
+    const d = new Date(t.getTime() - i * 864e5);
+    if (SLOT_DAYS.includes(d.getUTCDay())) return d.toISOString().slice(0, 10);
+  }
+  return trDay(now);
 }
+
+/** Verilen günden SONRAKİ ilk yayın günleri (n adet). */
+export function nextSlots(fromDay, n) {
+  const out = [];
+  let d = new Date(fromDay + 'T12:00:00Z');
+  while (out.length < n) {
+    d = new Date(d.getTime() + 864e5);
+    if (SLOT_DAYS.includes(d.getUTCDay())) out.push(d.toISOString().slice(0, 10));
+  }
+  return out;
+}
+
+const isQueued = (d) => !d.approved && !(d.qualityIssues?.length);
+export const queuedDrafts = () => listDrafts().filter(isQueued).sort((a, b) => Date.parse(a.createdAt) - Date.parse(b.createdAt));
+
+/** Sıradaki yazıların planlanan yayın tarihlerini döndürür: [{slug, title, publishOn}] */
+export function schedule(now = new Date()) {
+  const pending = listDrafts().filter((d) => d.approved);
+  const rel = readJson(RELEASE_STATE, {});
+  const base = pending.length || rel.lastSlot === latestSlot(now) ? latestSlot(now) : null;
+  const q = queuedDrafts();
+  const days = base ? nextSlots(base, q.length) : [latestSlot(now), ...nextSlots(latestSlot(now), Math.max(0, q.length - 1))];
+  return q.map((d, i) => ({ slug: d.slug, title: d.title, publishOn: days[i] }));
+}
+
+/**
+ * Yayın günü geldiyse sıradaki yazıyı onaylar. Kurallar:
+ *  - en son yayın günü (Pzt/Per) için henüz yazı bırakılmadıysa,
+ *  - ve onaylanıp yayın bekleyen başka yazı yoksa (birikme olmaz),
+ *  - TR saatiyle 06:00'dan sonra.
+ */
+export function releaseDue(now = new Date()) {
+  const slot = latestSlot(now);
+  const rel = readJson(RELEASE_STATE, {});
+  if (trTime(now).getUTCHours() < 6 && slot === trDay(now)) return { released: null, reason: 'saat erken' };
+  if (rel.lastSlot && rel.lastSlot >= slot) return { released: null, reason: `${slot} için yazı zaten bırakıldı` };
+  const waiting = listDrafts().find((d) => d.approved);
+  if (waiting) return { released: null, reason: `onaylı yazı yayın bekliyor: ${waiting.slug}` };
+  const next = queuedDrafts()[0];
+  if (!next) return { released: null, reason: 'sırada hazır yazı yok' };
+  const d = approveDraft(next.slug);
+  writeJson(RELEASE_STATE, { lastSlot: slot, slug: d.slug, at: now.toISOString() });
+  return { released: d, slot };
+}
+
+/** Yeni taslak gerekiyor mu? (sırada QUEUE_TARGET'tan az hazır yazı varsa) */
+export function draftNeeded() {
+  const ready = listDrafts().filter((d) => d.approved || isQueued(d)).length;
+  return ready < QUEUE_TARGET;
+}
+
+// Yayın tarihi satırını (taslaktaki yer tutucu ya da eski tarih) verilen günle günceller.
+const stampDate = (d, when = new Date()) => {
+  const re = /Yayın tarihi: [^<"\\]*/g;
+  const txt = `Yayın tarihi: ${trDate(when)}`;
+  d.contentHtml = String(d.contentHtml || '').replace(re, txt);
+  d.contentData = String(d.contentData || '').replace(re, txt);
+  for (const b of d.blocks || []) if (b.data?.text) b.data.text = b.data.text.replace(re, txt);
+};
 
 export async function createDraft({ topic: forcedTopic, feedback } = {}) {
   log('Site haritası okunuyor…');
@@ -140,9 +207,9 @@ export async function createDraft({ topic: forcedTopic, feedback } = {}) {
   const existingLabels = liveSlugs.map((s) => `/blog/${s}`);
 
   // Kılavuz: sadece topics.json'daki onaylı konular yazılır; liste bitince yeni konu uydurulmaz.
-  if (!forcedTopic && !catchUpNeeded()) {
-    log('Bu haftanın yazısı dün çıktı; telafi çalışması gerekmiyor.');
-    return { skipped: true, quiet: true, reason: 'telafi gerekmiyor' };
+  if (!forcedTopic && !feedback && !draftNeeded()) {
+    log(`Sırada yeterince hazır yazı var (${QUEUE_TARGET}); yeni taslak gerekmiyor.`);
+    return { skipped: true, quiet: true, reason: 'sırada yeterli yazı var' };
   }
   // Kalite eşiğini geçemeyip bekleyen taslak varsa önce o konu yeniden yazılır (eski taslak silinir)
   const failed = !forcedTopic && listDrafts().find((d) => !d.approved && d.qualityIssues?.length);
@@ -200,7 +267,7 @@ export async function createDraft({ topic: forcedTopic, feedback } = {}) {
   const imageSizes = {};
   const blocks = [];
   // Yazının başında yayın tarihi (taslak 08:17'de hazırlanıp aynı sabah 09:00'da yayınlanır).
-  blocks.push({ id: blockId(), type: 'paragraph', data: { text: `<i>Yayın tarihi: ${trDate()}</i>` } });
+  blocks.push({ id: blockId(), type: 'paragraph', data: { text: '<i>Yayın tarihi: __YAYIN__</i>' } }); // yayın günü gerçek tarihle doldurulur
   for (const b of post.blocks) {
     if (b.type === 'paragraph' && b.text) blocks.push({ id: blockId(), type: 'paragraph', data: { text: clean(b.text) } });
     else if (b.type === 'header' && b.text) blocks.push({ id: blockId(), type: 'header', data: { text: clean(b.text), level: b.level === 3 ? 3 : 2 } });
@@ -234,8 +301,8 @@ export async function createDraft({ topic: forcedTopic, feedback } = {}) {
 
   const draft = {
     topic,
-    // otomatik modda doğrudan yayına hazır; kalite eşiğini geçemeyen taslak yayınlanmaz
-    approved: process.env.AUTO_APPROVE !== 'false' && !issues.length,
+    // Sıraya girer; yayın günü (Pzt/Per) releaseDue() onaylar. Kalite eşiğini geçemeyen taslak sıraya girmez.
+    approved: false,
     qualityIssues: issues,
     words: wordCount(post.blocks),
     createdAt: new Date().toISOString(),
@@ -280,8 +347,8 @@ export function draftIssueBody(draft) {
 | Kalite eşiği (Blog Kılavuzu) | ${draft.qualityIssues?.length ? '❌ geçmedi' : '✅ geçti'} |
 | Kapak görseli | ${src} |
 ${draft.removedLinks.length ? `| Kaldırılan geçersiz linkler | ${draft.removedLinks.join(', ')} |\n` : ''}
-${draft.qualityIssues?.length ? `> ⚠️ **Kalite eşiği geçilmedi, bu yazı otomatik yayınlanmayacak.**\n> ${draft.qualityIssues.map((i) => '• ' + c(i)).join('\n> ')}\n> Düzeltip yeniden yazdırmak için \`/yeniden\`, yine de yayınlamak için \`/yayinla\` yazın.\n\n` : ''}${draft.approved
-  ? '⏰ **Bu yazı saat 09:00\'da otomatik olarak ikas\'a eklenecek** (bulut sunucudaki Soydaş Blog eklentisi yapar).\n**Yayınlanmasın istiyorsanız** 09:00\'dan önce \`/iptal\` yazın. **Değiştirmek için** \`/yeniden\` ve isteğinizi yazın.'
+${draft.qualityIssues?.length ? `> ⚠️ **Kalite eşiği geçilmedi, bu yazı otomatik yayınlanmayacak.**\n> ${draft.qualityIssues.map((i) => '• ' + c(i)).join('\n> ')}\n> Düzeltip yeniden yazdırmak için \`/yeniden\`, yine de yayınlamak için \`/yayinla\` yazın.\n\n` : ''}${!draft.qualityIssues?.length
+  ? `📅 **Sıraya girdi.** Planlanan yayın: **${schedule().find((x) => x.slug === draft.slug)?.publishOn || 'sıradaki Pazartesi/Perşembe'} 09:00** (yayın günü otomatik onaylanır, bulut sunucudaki Soydaş Blog eklentisi ikas'a ekler).\n**Hemen yayınlamak için** \`/yayinla\`, **vazgeçmek için** \`/iptal\`, **değiştirmek için** \`/yeniden\` ve isteğinizi yazın.`
   : '**Onaylamak için** bu sayfaya \`/yayinla\` yazın. **Yeniden yazdırmak için** \`/yeniden\` ve isteğinizi yazın. **Vazgeçmek için** \`/iptal\` yazın.'}
 
 ---
@@ -298,6 +365,7 @@ export function approveDraft(slug) {
   const d = readJson(f);
   d.approved = true;
   d.approvedAt = new Date().toISOString();
+  stampDate(d);
   writeJson(f, d);
   return d;
 }
@@ -310,12 +378,15 @@ export function getDraft(slug) {
   return readJson(path.join(DRAFTS, slug, 'draft.json'), null);
 }
 
-// Saat 10:00'u (TR) geçmesine rağmen yayına girmemiş onaylı taslaklar (uyarı için)
+// Onaylandığı gün TR 11:00'i geçmesine rağmen (ya da sonraki günlerde) yayına girmemiş yazılar (uyarı için)
 export function overdueDrafts(now = new Date()) {
-  const trHour = (now.getUTCHours() + 3) % 24;
-  if (trHour < 10) return [];
-  const todayTR = new Date(now.getTime() + 3 * 3600e3).toISOString().slice(0, 10);
-  return listDrafts().filter((d) => d.approved && !d.alerted && new Date(new Date(d.createdAt).getTime() + 3 * 3600e3).toISOString().slice(0, 10) <= todayTR);
+  const today = trDay(now);
+  const hour = trTime(now).getUTCHours();
+  return listDrafts().filter((d) => {
+    if (!d.approved || d.alerted) return false;
+    const day = trDay(new Date(d.approvedAt || d.createdAt));
+    return day < today || (day === today && hour >= 11 && Date.now() - Date.parse(d.approvedAt || d.createdAt) > 2 * 3600e3);
+  });
 }
 
 export function markAlerted(slug) {

@@ -11,7 +11,7 @@
 import fs from 'node:fs';
 import * as ikas from './ikas.js';
 import path from 'node:path';
-import { createDraft, draftIssueBody, approveDraft, discardDraft, getDraft, syncPublished, overdueDrafts, markAlerted, makePhotos } from './pipeline.js';
+import { releaseDue, schedule, createDraft, draftIssueBody, approveDraft, discardDraft, getDraft, syncPublished, overdueDrafts, markAlerted, makePhotos } from './pipeline.js';
 import { credit } from './images.js';
 
 const [, , cmd, ...rest] = process.argv;
@@ -72,6 +72,12 @@ async function main() {
       console.log(`Taslak hazır: ${draft.title} (${draft.slug})`);
       return;
     }
+    case 'release': {
+      const r = releaseDue();
+      console.log(r.released ? `Yayın günü (${r.slot}): onaylandı → ${r.released.title}` : `Onaylanacak yazı yok: ${r.reason}`);
+      console.log('Sıra:', JSON.stringify(schedule()));
+      return;
+    }
     case 'approve': {
       const d = approveDraft(rest[0]);
       console.log('Onaylandı:', d.title);
@@ -92,7 +98,7 @@ async function main() {
       fs.writeFileSync('out/synced.json', JSON.stringify(done));
       const late = overdueDrafts();
       late.forEach((d) => markAlerted(d.slug));
-      fs.writeFileSync('out/overdue.json', JSON.stringify(late.map((d) => ({ slug: d.slug }))));
+      fs.writeFileSync('out/overdue.json', JSON.stringify(late.map((d) => ({ slug: d.slug, title: d.title }))));
       if (late.length) console.log('Gecikenler:', late.map((d) => d.slug).join(', '));
       console.log(done.length ? `Yayına girenler: ${done.map((d) => d.slug).join(', ')}` : 'Yeni yayın yok.');
       return;
