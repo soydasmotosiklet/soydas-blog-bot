@@ -2,7 +2,10 @@ name: Günlük blog taslağı
 
 on:
   schedule:
-    - cron: '17 4 * * 1,2,4,5'   # 07:17 TR. Haftada 2 yazı: Pazartesi ve Perşembe; Salı/Cuma sadece önceki günün yazısı çıkmadıysa (telafi)
+    # Her gün: yayın günüyse (Pzt/Per) sıradaki yazıyı onaylar; sırada 2'den az hazır yazı varsa yenisini yazar.
+    # Yazılar yayın gününden önce hazırlandığı için GitHub'ın zamanlayıcı gecikmeleri yayını kaydırmaz.
+    - cron: '41 2 * * *'    # 05:41 TR
+    - cron: '13 13 * * *'   # 16:13 TR (yedek)
   workflow_dispatch:
     inputs:
       topic:
@@ -29,6 +32,14 @@ jobs:
           node-version: 20
           cache: npm
       - run: npm ci
+
+      - name: Yayın günüyse sıradaki yazıyı onayla
+        run: |
+          node src/cli.js release
+          git config user.name "soydas-blog-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A drafts state
+          git commit -m "Yayın günü: sıradaki yazı onaylandı" && git push || echo "değişiklik yok"
 
       - name: Taslak oluştur
         id: draft
@@ -73,4 +84,4 @@ jobs:
           gh label create taslak --color FBCA04 --description "Onay bekleyen blog taslağı" 2>/dev/null || true
           gh label create onaylandi --color 0E8A16 --description "Onaylandı, ikas'a eklenmeyi bekliyor" 2>/dev/null || true
           sleep 5   # görsellerin raw adreste hazır olması için
-          gh issue create --title "📰 Bugünün yazısı: $TITLE" --body-file out/issue.md --label taslak --assignee "${{ github.repository_owner }}"
+          gh issue create --title "📰 Sıradaki yazı: $TITLE" --body-file out/issue.md --label taslak --assignee "${{ github.repository_owner }}"

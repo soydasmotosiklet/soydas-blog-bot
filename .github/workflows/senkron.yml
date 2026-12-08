@@ -26,6 +26,8 @@ jobs:
           node-version: 20
           cache: npm
       - run: npm ci
+      - name: Yayın günüyse sıradaki yazıyı onayla
+        run: node src/cli.js release
       - name: Yayına girenleri bul
         run: node src/cli.js sync
       - name: Kaydet ve issue'ları kapat
@@ -34,11 +36,17 @@ jobs:
           git config user.email "bot@users.noreply.github.com"
           git add -A drafts state
           git commit -m "Yayına girenler senkronlandı" && git push || echo "değişiklik yok"
-          for SLUG in $(jq -r '.[].slug' out/overdue.json); do
-            for N in $(gh issue list --state open --label taslak --json number,body --jq ".[] | select(.body | contains(\"draft:$SLUG \")) | .number"); do
-              gh issue comment "$N" --body "⚠️ Bu yazı 09:00'da ikas'a eklenemedi. Büyük ihtimalle ikas oturumu kapandı: bulut bilgisayara bağlanıp ikas'a (Google ile) giriş yapın, eklenti yazıyı bir saat içinde otomatik ekler."
+          gh label create yayin-uyarisi --color B60205 --description "Blog yazısı zamanında yayınlanamadı" 2>/dev/null || true
+          if [ "$(jq length out/overdue.json)" != "0" ] && [ -z "$(gh issue list --label yayin-uyarisi --state open --json number --jq '.[].number')" ]; then
+            gh issue create --label yayin-uyarisi --assignee "${{ github.repository_owner }}" \
+              --title "🚨 Blog yazısı yayınlanamadı: $(jq -r '.[0].title' out/overdue.json)" \
+              --body "$(printf '%b' "Bugünün yazısı onaylandı ama ikas'a eklenemedi. Sebep neredeyse her zaman şunlardan biri:\n\n1. **Bulut sunucu kapalı** → AWS Lightsail → soydas-blog → Başlat\n2. **ikas oturumu kapandı** → Lightsail → RDP ile bağlan → ikas sekmesinde Giriş Yap\n\nDüzelince eklenti yazıyı bir saat içinde kendiliğinden ekler; yazı yayına girince bu uyarı otomatik kapanır.")"
+          fi
+          if [ "$(jq length out/synced.json)" != "0" ]; then
+            for N in $(gh issue list --label yayin-uyarisi --state open --json number --jq '.[].number'); do
+              gh issue comment "$N" --body "✅ Yazı yayına girdi, sorun çözüldü."; gh issue close "$N"
             done
-          done
+          fi
           for row in $(jq -c '.[] | {slug, url}' out/synced.json); do
             SLUG=$(echo "$row" | jq -r .slug); URL=$(echo "$row" | jq -r .url)
             for N in $(gh issue list --state open --label taslak --json number,body --jq ".[] | select(.body | contains(\"draft:$SLUG \")) | .number"); do
