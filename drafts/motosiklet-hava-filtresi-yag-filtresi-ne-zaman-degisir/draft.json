@@ -1,0 +1,334 @@
+{
+  "topic": "Motosiklet Hava Filtresi ve Yağ Filtresi Ne Zaman Değişir?",
+  "approved": false,
+  "qualityIssues": [],
+  "words": 989,
+  "createdAt": "2026-12-11T06:37:11.700Z",
+  "model": "claude-sonnet-5-5",
+  "title": "Motosiklet Hava Filtresi ve Yağ Filtresi Ne Zaman Değişir?",
+  "slug": "motosiklet-hava-filtresi-yag-filtresi-ne-zaman-degisir",
+  "shortDescription": "Hava ve yağ filtresi değişim zamanını belirleyen etkenler, tıkanma belirtileri ve filtre seçerken dikkat edilecekler bu rehberde.",
+  "seoTitle": "Hava ve Yağ Filtresi Ne Zaman Değişir? | Soydaş Motosiklet",
+  "seoDescription": "Motosiklet ve scooter hava filtresi ile yağ filtresi ne zaman değişir? Tıkanma belirtileri, üretici kılavuzu örnekleri ve doğru filtre seçimi bu yazıda.",
+  "images": {
+    "cover": "cover.jpg",
+    "inline": "inline.jpg",
+    "collage": "collage.jpg"
+  },
+  "coverPhoto": {
+    "provider": "gemini",
+    "id": "cover",
+    "user": "Gemini",
+    "link": ""
+  },
+  "blocks": [
+    {
+      "id": "m5lzm00001",
+      "type": "paragraph",
+      "data": {
+        "text": "<i>Yayın tarihi: __YAYIN__</i>"
+      }
+    },
+    {
+      "id": "m5lzm00002",
+      "type": "paragraph",
+      "data": {
+        "text": "Motorun nefes aldığı hava ile yağlandığı yağ, temiz kalmadığı sürece performansını koruyamaz. Bu işi üstlenen iki küçük parça, hava filtresi ve yağ filtresidir. İkisi de görünmez bir yerde durduğu için çoğu zaman unutulur; oysa tıkalı bir hava filtresi yakıt tüketimini ve gücü, kirlenmiş bir yağ sistemi ise motor ömrünü doğrudan etkiler. Bu yazıda hangi filtrenin ne zaman değiştirilmesi gerektiğini, üretici kılavuzlarının ne dediğini ve değişim zamanını öne çekmeniz gereken durumları ele alıyoruz."
+      }
+    },
+    {
+      "id": "m5lzm00003",
+      "type": "header",
+      "data": {
+        "text": "Hava Filtresi Ne İşe Yarar, Tıkanınca Ne Olur?",
+        "level": 2
+      }
+    },
+    {
+      "id": "m5lzm00004",
+      "type": "paragraph",
+      "data": {
+        "text": "Hava filtresi, motora giren havadaki toz, polen ve kum gibi parçacıkları tutar. Bu parçacıklar silindire ulaşırsa segman ve silindir cidarında aşınmaya yol açar. Filtre zamanla dolar ve hava akışı kısıtlanır; motor ihtiyaç duyduğu havayı alamadığı için karışım zenginleşir. Aşağıdaki belirtiler hava filtresinin kontrol edilmesi gerektiğini gösterebilir:"
+      }
+    },
+    {
+      "id": "m5lzm00005",
+      "type": "list",
+      "data": {
+        "style": "unordered",
+        "items": [
+          "Gaz tepkisinde gevşeklik ve ivmelenmede zayıflama",
+          "Yakıt tüketiminde fark edilir artış",
+          "Rölantide dalgalanma veya motorun ilk çalıştırmada zor çalışması",
+          "Egzozdan koyu duman çıkması",
+          "Filtre elemanının yoğun toz, yağ veya nemle kaplanmış görünmesi"
+        ]
+      }
+    },
+    {
+      "id": "m5lzm00006",
+      "type": "paragraph",
+      "data": {
+        "text": "Bu belirtiler başka arızalardan da kaynaklanabilir. Ancak hava filtresi kutusunu açıp elemana bakmak birkaç dakikalık bir işlemdir ve çoğu zaman ilk bakılacak yerdir."
+      }
+    },
+    {
+      "id": "m5lzm00007",
+      "type": "header",
+      "data": {
+        "text": "Hava Filtresi Ne Zaman Değişir?",
+        "level": 2
+      }
+    },
+    {
+      "id": "m5lzm00008",
+      "type": "paragraph",
+      "data": {
+        "text": "Tek bir geçerli kilometre yoktur; aralık motorun tipine, filtre malzemesine ve kullanım koşullarına göre değişir. Örnek olarak Yamaha NMAX 125/155 Türkçe kullanıcı el kitabında hava filtresi için periyodik kontrol (6.000 km) ve 18.000 km'de değişim belirtilir; aynı kılavuz, bu modeldeki yağlı kâğıt tipi elemanın basınçlı hava ile temizlenmemesi gerektiğini de vurgular. Honda'nın PCX kullanım kılavuzunda ise hava filtresi için, olağan dışı ıslak veya tozlu bölgelerde sürüyorsanız servisin daha sık yapılması gerektiği ayrıca not edilmiştir. Honda PCX125 kılavuzuna göre viskoz tip elemanın hava ile üflenerek temizlenmesi performansı düşürür."
+      }
+    },
+    {
+      "id": "m5lzm00009",
+      "type": "paragraph",
+      "data": {
+        "text": "Bu örnekler tüm modeller için geçerli değildir. Kendi aracınızın değişim aralığı için kullanım kılavuzundaki periyodik bakım tablosuna bakın. Şu durumlarda ise tabloda yazan zamanı beklemeden elemanı kontrol etmelisiniz:"
+      }
+    },
+    {
+      "id": "m5lzm0000a",
+      "type": "list",
+      "data": {
+        "style": "unordered",
+        "items": [
+          "Toprak, şantiye veya tozlu yollarda sık sürüş",
+          "Yağmurlu ve nemli havada yoğun kullanım",
+          "Uzun süre garajda bekleyen ve içine kir veya kemirgen girmiş olabilecek araçlar",
+          "Elemanın üzerinde yağ bulaşması veya yırtık fark edilmesi"
+        ]
+      }
+    },
+    {
+      "id": "m5lzm0000b",
+      "type": "image",
+      "data": {
+        "file": {
+          "url": "__IMG_inline__"
+        },
+        "caption": "Hava filtresi kutusundan çıkarılan kirli eleman, yenisiyle karşılaştırma için",
+        "withBorder": false,
+        "stretched": false,
+        "withBackground": false
+      }
+    },
+    {
+      "id": "m5lzm0000c",
+      "type": "header",
+      "data": {
+        "text": "Yağ Filtresi Ne Zaman Değişir?",
+        "level": 2
+      }
+    },
+    {
+      "id": "m5lzm0000d",
+      "type": "paragraph",
+      "data": {
+        "text": "Yağ filtresi, motor yağındaki metal tozu, yanma artıkları ve kir parçacıklarını tutar. Doygunluğa ulaşan filtre yağı yeterince temizleyemez. Bu yüzden yağ filtresinin değişimi, motor yağı değişimiyle birlikte planlanır. Yamaha NMAX kılavuzları motor yağı ve yağ filtresinin periyodik bakım ve yağlama tablosunda belirtilen aralıklarda değiştirilmesini ister; 2025 NMAX 125 kılavuzunda yağ değişimi göstergesi ilk 1.000 km'de, ardından 5.000 km'de ve sonrasında her 6.000 km'de uyarı verir."
+      }
+    },
+    {
+      "id": "m5lzm0000e",
+      "type": "paragraph",
+      "data": {
+        "text": "Her motosiklette kartuş tipi yağ filtresi bulunmaz. Bazı scooter modellerinde, örneğin Honda PCX'in kılavuzunda görüldüğü gibi, kartuş yerine temizlenebilen bir yağ süzgeci (strainer screen) bakım tablosunda ayrı bir kalem olarak yer alır. Aracınızda hangi sistemin olduğunu kılavuzdan ve bakım tablosundan öğrenmeniz gerekir."
+      }
+    },
+    {
+      "id": "m5lzm0000f",
+      "type": "paragraph",
+      "data": {
+        "text": "Sık kısa mesafe, dur-kalk trafik ve yüksek devir kullanımı yağı daha çabuk yıpratır. Böyle bir kullanımınız varsa değişimleri kılavuzdaki aralığın üst sınırına kadar uzatmayın. Yağ seçimi konusunda <a href=\"/blog/motosiklet-yagi-secimi-10w-40-jaso-ma-ve-mb-farki\">10W-40 yağ seçimi ve JASO MA/MB farkı</a> yazımıza göz atabilirsiniz."
+      }
+    },
+    {
+      "id": "m5lzm0000g",
+      "type": "header",
+      "data": {
+        "text": "Filtre Tiplerine Göre Değişim Mantığı",
+        "level": 2
+      }
+    },
+    {
+      "id": "m5lzm0000h",
+      "type": "table",
+      "data": {
+        "withHeadings": true,
+        "content": [
+          [
+            "<b>Filtre tipi</b>",
+            "<b>Genel özellik</b>",
+            "<b>Bakım yaklaşımı</b>"
+          ],
+          [
+            "Kâğıt hava filtresi",
+            "Tek kullanımlık, kıvrımlı elemandır",
+            "Temizlenmez, periyoda göre değiştirilir"
+          ],
+          [
+            "Yağlı kâğıt / viskoz hava filtresi",
+            "Yüzeyi tozu tutan özel yağla kaplıdır",
+            "Basınçlı hava ile temizlenmez, üretici belirtmişse değiştirilir"
+          ],
+          [
+            "Sünger hava filtresi",
+            "Köpük yapıdadır",
+            "Üretici izin veriyorsa yıkanıp yağlanır, hasarlıysa değişir"
+          ],
+          [
+            "Kartuş yağ filtresi",
+            "Dışı metal veya plastik gövdelidir",
+            "Yağ değişimi bakımında kılavuza göre yenilenir"
+          ],
+          [
+            "Yağ süzgeci",
+            "Metal ağ yapıdadır",
+            "Kılavuzdaki aralıkta temizlenir, hasarlıysa yenilenir"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "m5lzm0000i",
+      "type": "header",
+      "data": {
+        "text": "Doğru Filtreyi Seçerken Nelere Bakılmalı?",
+        "level": 2
+      }
+    },
+    {
+      "id": "m5lzm0000j",
+      "type": "paragraph",
+      "data": {
+        "text": "Filtre seçiminde en önemli ölçüt model uyumudur. Gövde boyutu, conta yapısı ve diş ölçüsü yanlış olan bir yağ filtresi sızıntıya, uyumsuz bir hava filtresi ise kaçak havaya neden olur. Ürün adında modeliniz açıkça yazılı olan parçaları tercih edin."
+      }
+    },
+    {
+      "id": "m5lzm0000k",
+      "type": "image",
+      "data": {
+        "file": {
+          "url": "__IMG_collage__"
+        },
+        "caption": "Hava ve yağ filtresi seçenekleri – Soydaş Motosiklet",
+        "withBorder": false,
+        "stretched": false,
+        "withBackground": false
+      }
+    },
+    {
+      "id": "m5lzm0000l",
+      "type": "paragraph",
+      "data": {
+        "text": "Örneğin Yamaha scooter ve sport modelleri için <a href=\"/hiflo-yag-filtresi-hf141-yamaha-x-max-125-2507300-yzf-r25-wr-125-250-400\">Hiflo HF141 yağ filtresi</a> ürün adında X-Max 125/250/300/400 ve YZF-R25 gibi modeller belirtilmiştir. X-Max 250 ve 300 sahipleri hava tarafında <a href=\"/hiflo-hava-filtresi-hfa4301-yamaha-x-max-250-300\">Hiflo HFA4301 hava filtresini</a> inceleyebilir. Honda tarafında <a href=\"/monero-hava-filtre-elemani-honda-pcx-2021-2024-2025\">Monero Honda PCX hava filtre elemanı</a> 2021-2025 PCX için, <a href=\"/hiflo-yag-filtresi-hf103-honda-cb-250-r\">Hiflo HF103 yağ filtresi</a> ise Honda CB 250 R için listelenmiştir. Bajaj Pulsar NS 200 kullanıyorsanız <a href=\"/boss-hava-filtre-elemani-bs6302-bajaj-pulsar-ns-200-rs-200\">Boss BS6302 hava filtre elemanı</a> uyumlu modeller arasında NS 200 ve RS 200'ü sayar."
+      }
+    },
+    {
+      "id": "m5lzm0000m",
+      "type": "paragraph",
+      "data": {
+        "text": "Diğer modeller için <a href=\"/yag-filtresi\">yağ filtresi</a>, <a href=\"/hava-filtre-elemani\">hava filtre elemanı</a> ve <a href=\"/filtre-grubu\">filtre grubu</a> kategorilerine bakabilirsiniz. Değişim sırasında yağ da gerekiyorsa <a href=\"/yaglar\">motor yağları</a> sayfası işinize yarar."
+      }
+    },
+    {
+      "id": "m5lzm0000n",
+      "type": "header",
+      "data": {
+        "text": "Değişimde Dikkat Edilecek Noktalar",
+        "level": 2
+      }
+    },
+    {
+      "id": "m5lzm0000o",
+      "type": "list",
+      "data": {
+        "style": "ordered",
+        "items": [
+          "Kılavuzdaki doğru filtre ve yağ tipini, motor soğukken ve araç düz zeminde dururken kontrol edin.",
+          "Yağ filtresinin contasını takmadan önce ince bir tabaka yağla nemlendirin; sıkma değeri için kılavuzdaki tork bilgisini kullanın.",
+          "Eski filtreyi ve yağı çevreye zarar vermeyecek şekilde, atık toplama noktasına teslim edin.",
+          "Hava filtresi kutusunu kapatırken kapak ve kelepçelerin tam oturduğundan emin olun; kaçak hava motora kirli hava girmesine neden olur.",
+          "Değişimden sonra motoru çalıştırıp yağ sızıntısı olup olmadığına bakın, ardından yağ seviyesini çubukla kontrol edin."
+        ]
+      }
+    },
+    {
+      "id": "m5lzm0000p",
+      "type": "paragraph",
+      "data": {
+        "text": "Scooter kullanıyorsanız aynı bakımda kayış ve makara durumuna da bakmak mantıklıdır. Konuyla ilgili <a href=\"/blog/scooter-varyator-bakimi-kayis-makara-ve-debriyaj\">scooter varyatör bakımı</a> yazımız bu noktada faydalı olacaktır."
+      }
+    },
+    {
+      "id": "m5lzm0000q",
+      "type": "header",
+      "data": {
+        "text": "Sık Sorulan Sorular",
+        "level": 2
+      }
+    },
+    {
+      "id": "m5lzm0000r",
+      "type": "header",
+      "data": {
+        "text": "Hava filtresini üfleyerek temizleyip tekrar kullanabilir miyim?",
+        "level": 3
+      }
+    },
+    {
+      "id": "m5lzm0000s",
+      "type": "paragraph",
+      "data": {
+        "text": "Filtrenin tipine bağlıdır. Yamaha NMAX kılavuzu yağlı kâğıt tipi elemanın basınçlı havayla temizlenmemesini, Honda PCX125 kılavuzu ise viskoz tip elemanın üflenerek temizlenmemesini söyler. Sünger filtrelerde yıkama izni üreticiye göre değişir; emin değilseniz kılavuza bakın."
+      }
+    },
+    {
+      "id": "m5lzm0000t",
+      "type": "header",
+      "data": {
+        "text": "Yağ değiştirdim, filtreyi de her seferinde değiştirmem gerekir mi?",
+        "level": 3
+      }
+    },
+    {
+      "id": "m5lzm0000u",
+      "type": "paragraph",
+      "data": {
+        "text": "Bu da modele bağlıdır. Bazı araçlarda filtre her yağ değişiminde yenilenir, bazılarında ise süzgeç temizlenir veya filtre belirli aralıklarla değişir. Kesin bilgi için aracınızın periyodik bakım tablosunu inceleyin."
+      }
+    },
+    {
+      "id": "m5lzm0000v",
+      "type": "header",
+      "data": {
+        "text": "Araç az kullanılıyorsa filtre değişimi gerekir mi?",
+        "level": 3
+      }
+    },
+    {
+      "id": "m5lzm0000w",
+      "type": "paragraph",
+      "data": {
+        "text": "Evet. Yağ zamanla kullanılmasa bile yaşlanır; üreticilerin bakım tabloları genellikle kilometreye ek olarak süre sınırı da koyar. Honda PCX kılavuzundaki motor yağı kalemi için süre bilgisi verilmesi buna örnektir. Filtreleri de yağ bakımıyla birlikte düşünmek doğru olur."
+      }
+    },
+    {
+      "id": "m5lzm0000x",
+      "type": "paragraph",
+      "data": {
+        "text": "Özetle hava ve yağ filtresi değişimini belirleyen şey tek bir rakam değil; aracınızın kılavuzu, kullanım koşulları ve filtrenin tipidir. Doğru parçayı seçmek veya aracınıza hangi filtrenin uygun olduğunu sormak için <a href=\"/pages/iletisim\">bizimle iletişime geçebilirsiniz</a>. Model rehberleri için Yamaha NMAX 125 bakım ve yedek parça rehberini de inceleyebilirsiniz."
+      }
+    }
+  ],
+  "contentHtml": "<html lang=\"en\">\n          <style>.ikas-editor-v1>table,td,th{border:1px solid #e8e8eb;border-collapse:collapse;font-size:14px}.ikas-editor-v1>th,td{padding:6px 12px}.ikas-editor-v1 ul,.ikas-editor-v1 ol{padding-left:20px}.ikas-editor-v1 ul li{list-style-type:disc;margin:8px 0 8px 16px}.ikas-editor-v1 ol li{list-style-type:decimal;margin:8px 0 8px 16px}.ikas-editor-v1 li{margin:8px 0 8px 16px}.ikas-editor-v1 code{display:block;white-space:pre-wrap}.ikas-editor-v1 blockquote{margin-inline-start:0;border-left:3px solid rgb(41 41 41);padding-left:23px}.ikas-editor-v1 figure{margin-inline:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:0;width:100%}.ikas-editor-v1 img{max-width:800px;object-fit:cover;object-position:center}.ikas-editor-v1 img.img-bg{padding:1.5em!important;background:#cdd1e0!important}.ikas-editor-v1 img.img-fullwidth{width:100%!important;max-width:100%!important;margin:0 auto!important}.ikas-editor-v1 figcaption{text-align:center;padding-top:6px;word-break:break-word;font-size:12px;background:0 0;z-index:{};}.ikas-editor-v1 .embed-youtube{width:100%;height:400px}.ikas-editor-v1 a{color:#0070f3;text-decoration:underline;cursor:pointer}.ikas-editor-v1 a:hover{opacity:.8}.products-container{display:flex;flex-direction:column;gap:10px}.product-block-container{margin:0 auto;cursor:pointer;flex:1;display:flex;gap:20px;padding:10px 0}.product-image{width:120px;height:120px;object-fit:cover;border-radius:4px;flex-shrink:0}.product-name{font-size:15px;font-weight:500;width:100%;margin:0 0 4px}.product-brand{font-size:13px;font-weight:400;color:#adb5bd;margin:0 0 4px}.product-discount-price,.product-price{width:fit-content;font-size:16px;font-weight:500;color:#000}.product-price{margin:6px 0 0}.product-discount-price{margin:6px 8px 0 0;text-decoration:line-through}.ikas-editor-v1 table b{font-weight:bold}.ikas-editor-v1 table i{font-style:italic}</style>\n          <div class=\"ikas-editor-v1\">\n          <p class=\"editor-paragraph\"> <i>Yayın tarihi: __YAYIN__</i> </p><p class=\"editor-paragraph\"> Motorun nefes aldığı hava ile yağlandığı yağ, temiz kalmadığı sürece performansını koruyamaz. Bu işi üstlenen iki küçük parça, hava filtresi ve yağ filtresidir. İkisi de görünmez bir yerde durduğu için çoğu zaman unutulur; oysa tıkalı bir hava filtresi yakıt tüketimini ve gücü, kirlenmiş bir yağ sistemi ise motor ömrünü doğrudan etkiler. Bu yazıda hangi filtrenin ne zaman değiştirilmesi gerektiğini, üretici kılavuzlarının ne dediğini ve değişim zamanını öne çekmeniz gereken durumları ele alıyoruz. </p><h2>Hava Filtresi Ne İşe Yarar, Tıkanınca Ne Olur?</h2><p class=\"editor-paragraph\"> Hava filtresi, motora giren havadaki toz, polen ve kum gibi parçacıkları tutar. Bu parçacıklar silindire ulaşırsa segman ve silindir cidarında aşınmaya yol açar. Filtre zamanla dolar ve hava akışı kısıtlanır; motor ihtiyaç duyduğu havayı alamadığı için karışım zenginleşir. Aşağıdaki belirtiler hava filtresinin kontrol edilmesi gerektiğini gösterebilir: </p><ul><li>Gaz tepkisinde gevşeklik ve ivmelenmede zayıflama</li><li>Yakıt tüketiminde fark edilir artış</li><li>Rölantide dalgalanma veya motorun ilk çalıştırmada zor çalışması</li><li>Egzozdan koyu duman çıkması</li><li>Filtre elemanının yoğun toz, yağ veya nemle kaplanmış görünmesi</li></ul><p class=\"editor-paragraph\"> Bu belirtiler başka arızalardan da kaynaklanabilir. Ancak hava filtresi kutusunu açıp elemana bakmak birkaç dakikalık bir işlemdir ve çoğu zaman ilk bakılacak yerdir. </p><h2>Hava Filtresi Ne Zaman Değişir?</h2><p class=\"editor-paragraph\"> Tek bir geçerli kilometre yoktur; aralık motorun tipine, filtre malzemesine ve kullanım koşullarına göre değişir. Örnek olarak Yamaha NMAX 125/155 Türkçe kullanıcı el kitabında hava filtresi için periyodik kontrol (6.000 km) ve 18.000 km'de değişim belirtilir; aynı kılavuz, bu modeldeki yağlı kâğıt tipi elemanın basınçlı hava ile temizlenmemesi gerektiğini de vurgular. Honda'nın PCX kullanım kılavuzunda ise hava filtresi için, olağan dışı ıslak veya tozlu bölgelerde sürüyorsanız servisin daha sık yapılması gerektiği ayrıca not edilmiştir. Honda PCX125 kılavuzuna göre viskoz tip elemanın hava ile üflenerek temizlenmesi performansı düşürür. </p><p class=\"editor-paragraph\"> Bu örnekler tüm modeller için geçerli değildir. Kendi aracınızın değişim aralığı için kullanım kılavuzundaki periyodik bakım tablosuna bakın. Şu durumlarda ise tabloda yazan zamanı beklemeden elemanı kontrol etmelisiniz: </p><ul><li>Toprak, şantiye veya tozlu yollarda sık sürüş</li><li>Yağmurlu ve nemli havada yoğun kullanım</li><li>Uzun süre garajda bekleyen ve içine kir veya kemirgen girmiş olabilecek araçlar</li><li>Elemanın üzerinde yağ bulaşması veya yırtık fark edilmesi</li></ul><figure class=\"editor-fig-img\"><img class=\"editor-img   \" src=\"__IMG_inline__\" alt=\"Hava filtresi kutusundan çıkarılan kirli eleman, yenisiyle karşılaştırma için\" width=\"1080\" height=\"675\" style=\"max-width: 100%; aspect-ratio: 1080 / 675;\"><figcaption class=\"editor-fig-cap\">Hava filtresi kutusundan çıkarılan kirli eleman, yenisiyle karşılaştırma için</figcaption></figure><h2>Yağ Filtresi Ne Zaman Değişir?</h2><p class=\"editor-paragraph\"> Yağ filtresi, motor yağındaki metal tozu, yanma artıkları ve kir parçacıklarını tutar. Doygunluğa ulaşan filtre yağı yeterince temizleyemez. Bu yüzden yağ filtresinin değişimi, motor yağı değişimiyle birlikte planlanır. Yamaha NMAX kılavuzları motor yağı ve yağ filtresinin periyodik bakım ve yağlama tablosunda belirtilen aralıklarda değiştirilmesini ister; 2025 NMAX 125 kılavuzunda yağ değişimi göstergesi ilk 1.000 km'de, ardından 5.000 km'de ve sonrasında her 6.000 km'de uyarı verir. </p><p class=\"editor-paragraph\"> Her motosiklette kartuş tipi yağ filtresi bulunmaz. Bazı scooter modellerinde, örneğin Honda PCX'in kılavuzunda görüldüğü gibi, kartuş yerine temizlenebilen bir yağ süzgeci (strainer screen) bakım tablosunda ayrı bir kalem olarak yer alır. Aracınızda hangi sistemin olduğunu kılavuzdan ve bakım tablosundan öğrenmeniz gerekir. </p><p class=\"editor-paragraph\"> Sık kısa mesafe, dur-kalk trafik ve yüksek devir kullanımı yağı daha çabuk yıpratır. Böyle bir kullanımınız varsa değişimleri kılavuzdaki aralığın üst sınırına kadar uzatmayın. Yağ seçimi konusunda <a href=\"/blog/motosiklet-yagi-secimi-10w-40-jaso-ma-ve-mb-farki\">10W-40 yağ seçimi ve JASO MA/MB farkı</a> yazımıza göz atabilirsiniz. </p><h2>Filtre Tiplerine Göre Değişim Mantığı</h2><table><tbody><tr><td><b>Filtre tipi</b></td><td><b>Genel özellik</b></td><td><b>Bakım yaklaşımı</b></td></tr><tr><td>Kâğıt hava filtresi</td><td>Tek kullanımlık, kıvrımlı elemandır</td><td>Temizlenmez, periyoda göre değiştirilir</td></tr><tr><td>Yağlı kâğıt / viskoz hava filtresi</td><td>Yüzeyi tozu tutan özel yağla kaplıdır</td><td>Basınçlı hava ile temizlenmez, üretici belirtmişse değiştirilir</td></tr><tr><td>Sünger hava filtresi</td><td>Köpük yapıdadır</td><td>Üretici izin veriyorsa yıkanıp yağlanır, hasarlıysa değişir</td></tr><tr><td>Kartuş yağ filtresi</td><td>Dışı metal veya plastik gövdelidir</td><td>Yağ değişimi bakımında kılavuza göre yenilenir</td></tr><tr><td>Yağ süzgeci</td><td>Metal ağ yapıdadır</td><td>Kılavuzdaki aralıkta temizlenir, hasarlıysa yenilenir</td></tr></tbody></table><h2>Doğru Filtreyi Seçerken Nelere Bakılmalı?</h2><p class=\"editor-paragraph\"> Filtre seçiminde en önemli ölçüt model uyumudur. Gövde boyutu, conta yapısı ve diş ölçüsü yanlış olan bir yağ filtresi sızıntıya, uyumsuz bir hava filtresi ise kaçak havaya neden olur. Ürün adında modeliniz açıkça yazılı olan parçaları tercih edin. </p><figure class=\"editor-fig-img\"><img class=\"editor-img   \" src=\"__IMG_collage__\" alt=\"Hava ve yağ filtresi seçenekleri – Soydaş Motosiklet\" width=\"1080\" height=\"360\" style=\"max-width: 100%; aspect-ratio: 1080 / 360;\"><figcaption class=\"editor-fig-cap\">Hava ve yağ filtresi seçenekleri – Soydaş Motosiklet</figcaption></figure><p class=\"editor-paragraph\"> Örneğin Yamaha scooter ve sport modelleri için <a href=\"/hiflo-yag-filtresi-hf141-yamaha-x-max-125-2507300-yzf-r25-wr-125-250-400\">Hiflo HF141 yağ filtresi</a> ürün adında X-Max 125/250/300/400 ve YZF-R25 gibi modeller belirtilmiştir. X-Max 250 ve 300 sahipleri hava tarafında <a href=\"/hiflo-hava-filtresi-hfa4301-yamaha-x-max-250-300\">Hiflo HFA4301 hava filtresini</a> inceleyebilir. Honda tarafında <a href=\"/monero-hava-filtre-elemani-honda-pcx-2021-2024-2025\">Monero Honda PCX hava filtre elemanı</a> 2021-2025 PCX için, <a href=\"/hiflo-yag-filtresi-hf103-honda-cb-250-r\">Hiflo HF103 yağ filtresi</a> ise Honda CB 250 R için listelenmiştir. Bajaj Pulsar NS 200 kullanıyorsanız <a href=\"/boss-hava-filtre-elemani-bs6302-bajaj-pulsar-ns-200-rs-200\">Boss BS6302 hava filtre elemanı</a> uyumlu modeller arasında NS 200 ve RS 200'ü sayar. </p><p class=\"editor-paragraph\"> Diğer modeller için <a href=\"/yag-filtresi\">yağ filtresi</a>, <a href=\"/hava-filtre-elemani\">hava filtre elemanı</a> ve <a href=\"/filtre-grubu\">filtre grubu</a> kategorilerine bakabilirsiniz. Değişim sırasında yağ da gerekiyorsa <a href=\"/yaglar\">motor yağları</a> sayfası işinize yarar. </p><h2>Değişimde Dikkat Edilecek Noktalar</h2><ol><li>Kılavuzdaki doğru filtre ve yağ tipini, motor soğukken ve araç düz zeminde dururken kontrol edin.</li><li>Yağ filtresinin contasını takmadan önce ince bir tabaka yağla nemlendirin; sıkma değeri için kılavuzdaki tork bilgisini kullanın.</li><li>Eski filtreyi ve yağı çevreye zarar vermeyecek şekilde, atık toplama noktasına teslim edin.</li><li>Hava filtresi kutusunu kapatırken kapak ve kelepçelerin tam oturduğundan emin olun; kaçak hava motora kirli hava girmesine neden olur.</li><li>Değişimden sonra motoru çalıştırıp yağ sızıntısı olup olmadığına bakın, ardından yağ seviyesini çubukla kontrol edin.</li></ol><p class=\"editor-paragraph\"> Scooter kullanıyorsanız aynı bakımda kayış ve makara durumuna da bakmak mantıklıdır. Konuyla ilgili <a href=\"/blog/scooter-varyator-bakimi-kayis-makara-ve-debriyaj\">scooter varyatör bakımı</a> yazımız bu noktada faydalı olacaktır. </p><h2>Sık Sorulan Sorular</h2><h3>Hava filtresini üfleyerek temizleyip tekrar kullanabilir miyim?</h3><p class=\"editor-paragraph\"> Filtrenin tipine bağlıdır. Yamaha NMAX kılavuzu yağlı kâğıt tipi elemanın basınçlı havayla temizlenmemesini, Honda PCX125 kılavuzu ise viskoz tip elemanın üflenerek temizlenmemesini söyler. Sünger filtrelerde yıkama izni üreticiye göre değişir; emin değilseniz kılavuza bakın. </p><h3>Yağ değiştirdim, filtreyi de her seferinde değiştirmem gerekir mi?</h3><p class=\"editor-paragraph\"> Bu da modele bağlıdır. Bazı araçlarda filtre her yağ değişiminde yenilenir, bazılarında ise süzgeç temizlenir veya filtre belirli aralıklarla değişir. Kesin bilgi için aracınızın periyodik bakım tablosunu inceleyin. </p><h3>Araç az kullanılıyorsa filtre değişimi gerekir mi?</h3><p class=\"editor-paragraph\"> Evet. Yağ zamanla kullanılmasa bile yaşlanır; üreticilerin bakım tabloları genellikle kilometreye ek olarak süre sınırı da koyar. Honda PCX kılavuzundaki motor yağı kalemi için süre bilgisi verilmesi buna örnektir. Filtreleri de yağ bakımıyla birlikte düşünmek doğru olur. </p><p class=\"editor-paragraph\"> Özetle hava ve yağ filtresi değişimini belirleyen şey tek bir rakam değil; aracınızın kılavuzu, kullanım koşulları ve filtrenin tipidir. Doğru parçayı seçmek veya aracınıza hangi filtrenin uygun olduğunu sormak için <a href=\"/pages/iletisim\">bizimle iletişime geçebilirsiniz</a>. Model rehberleri için Yamaha NMAX 125 bakım ve yedek parça rehberini de inceleyebilirsiniz. </p>\n          </div>\n          </html>\n  ",
+  "contentData": "{\"time\":1796971031701,\"blocks\":[{\"id\":\"m5lzm00001\",\"type\":\"paragraph\",\"data\":{\"text\":\"<i>Yayın tarihi: __YAYIN__</i>\"}},{\"id\":\"m5lzm00002\",\"type\":\"paragraph\",\"data\":{\"text\":\"Motorun nefes aldığı hava ile yağlandığı yağ, temiz kalmadığı sürece performansını koruyamaz. Bu işi üstlenen iki küçük parça, hava filtresi ve yağ filtresidir. İkisi de görünmez bir yerde durduğu için çoğu zaman unutulur; oysa tıkalı bir hava filtresi yakıt tüketimini ve gücü, kirlenmiş bir yağ sistemi ise motor ömrünü doğrudan etkiler. Bu yazıda hangi filtrenin ne zaman değiştirilmesi gerektiğini, üretici kılavuzlarının ne dediğini ve değişim zamanını öne çekmeniz gereken durumları ele alıyoruz.\"}},{\"id\":\"m5lzm00003\",\"type\":\"header\",\"data\":{\"text\":\"Hava Filtresi Ne İşe Yarar, Tıkanınca Ne Olur?\",\"level\":2}},{\"id\":\"m5lzm00004\",\"type\":\"paragraph\",\"data\":{\"text\":\"Hava filtresi, motora giren havadaki toz, polen ve kum gibi parçacıkları tutar. Bu parçacıklar silindire ulaşırsa segman ve silindir cidarında aşınmaya yol açar. Filtre zamanla dolar ve hava akışı kısıtlanır; motor ihtiyaç duyduğu havayı alamadığı için karışım zenginleşir. Aşağıdaki belirtiler hava filtresinin kontrol edilmesi gerektiğini gösterebilir:\"}},{\"id\":\"m5lzm00005\",\"type\":\"list\",\"data\":{\"style\":\"unordered\",\"items\":[\"Gaz tepkisinde gevşeklik ve ivmelenmede zayıflama\",\"Yakıt tüketiminde fark edilir artış\",\"Rölantide dalgalanma veya motorun ilk çalıştırmada zor çalışması\",\"Egzozdan koyu duman çıkması\",\"Filtre elemanının yoğun toz, yağ veya nemle kaplanmış görünmesi\"]}},{\"id\":\"m5lzm00006\",\"type\":\"paragraph\",\"data\":{\"text\":\"Bu belirtiler başka arızalardan da kaynaklanabilir. Ancak hava filtresi kutusunu açıp elemana bakmak birkaç dakikalık bir işlemdir ve çoğu zaman ilk bakılacak yerdir.\"}},{\"id\":\"m5lzm00007\",\"type\":\"header\",\"data\":{\"text\":\"Hava Filtresi Ne Zaman Değişir?\",\"level\":2}},{\"id\":\"m5lzm00008\",\"type\":\"paragraph\",\"data\":{\"text\":\"Tek bir geçerli kilometre yoktur; aralık motorun tipine, filtre malzemesine ve kullanım koşullarına göre değişir. Örnek olarak Yamaha NMAX 125/155 Türkçe kullanıcı el kitabında hava filtresi için periyodik kontrol (6.000 km) ve 18.000 km'de değişim belirtilir; aynı kılavuz, bu modeldeki yağlı kâğıt tipi elemanın basınçlı hava ile temizlenmemesi gerektiğini de vurgular. Honda'nın PCX kullanım kılavuzunda ise hava filtresi için, olağan dışı ıslak veya tozlu bölgelerde sürüyorsanız servisin daha sık yapılması gerektiği ayrıca not edilmiştir. Honda PCX125 kılavuzuna göre viskoz tip elemanın hava ile üflenerek temizlenmesi performansı düşürür.\"}},{\"id\":\"m5lzm00009\",\"type\":\"paragraph\",\"data\":{\"text\":\"Bu örnekler tüm modeller için geçerli değildir. Kendi aracınızın değişim aralığı için kullanım kılavuzundaki periyodik bakım tablosuna bakın. Şu durumlarda ise tabloda yazan zamanı beklemeden elemanı kontrol etmelisiniz:\"}},{\"id\":\"m5lzm0000a\",\"type\":\"list\",\"data\":{\"style\":\"unordered\",\"items\":[\"Toprak, şantiye veya tozlu yollarda sık sürüş\",\"Yağmurlu ve nemli havada yoğun kullanım\",\"Uzun süre garajda bekleyen ve içine kir veya kemirgen girmiş olabilecek araçlar\",\"Elemanın üzerinde yağ bulaşması veya yırtık fark edilmesi\"]}},{\"id\":\"m5lzm0000b\",\"type\":\"image\",\"data\":{\"file\":{\"url\":\"__IMG_inline__\"},\"caption\":\"Hava filtresi kutusundan çıkarılan kirli eleman, yenisiyle karşılaştırma için\",\"withBorder\":false,\"stretched\":false,\"withBackground\":false}},{\"id\":\"m5lzm0000c\",\"type\":\"header\",\"data\":{\"text\":\"Yağ Filtresi Ne Zaman Değişir?\",\"level\":2}},{\"id\":\"m5lzm0000d\",\"type\":\"paragraph\",\"data\":{\"text\":\"Yağ filtresi, motor yağındaki metal tozu, yanma artıkları ve kir parçacıklarını tutar. Doygunluğa ulaşan filtre yağı yeterince temizleyemez. Bu yüzden yağ filtresinin değişimi, motor yağı değişimiyle birlikte planlanır. Yamaha NMAX kılavuzları motor yağı ve yağ filtresinin periyodik bakım ve yağlama tablosunda belirtilen aralıklarda değiştirilmesini ister; 2025 NMAX 125 kılavuzunda yağ değişimi göstergesi ilk 1.000 km'de, ardından 5.000 km'de ve sonrasında her 6.000 km'de uyarı verir.\"}},{\"id\":\"m5lzm0000e\",\"type\":\"paragraph\",\"data\":{\"text\":\"Her motosiklette kartuş tipi yağ filtresi bulunmaz. Bazı scooter modellerinde, örneğin Honda PCX'in kılavuzunda görüldüğü gibi, kartuş yerine temizlenebilen bir yağ süzgeci (strainer screen) bakım tablosunda ayrı bir kalem olarak yer alır. Aracınızda hangi sistemin olduğunu kılavuzdan ve bakım tablosundan öğrenmeniz gerekir.\"}},{\"id\":\"m5lzm0000f\",\"type\":\"paragraph\",\"data\":{\"text\":\"Sık kısa mesafe, dur-kalk trafik ve yüksek devir kullanımı yağı daha çabuk yıpratır. Böyle bir kullanımınız varsa değişimleri kılavuzdaki aralığın üst sınırına kadar uzatmayın. Yağ seçimi konusunda <a href=\\\"/blog/motosiklet-yagi-secimi-10w-40-jaso-ma-ve-mb-farki\\\">10W-40 yağ seçimi ve JASO MA/MB farkı</a> yazımıza göz atabilirsiniz.\"}},{\"id\":\"m5lzm0000g\",\"type\":\"header\",\"data\":{\"text\":\"Filtre Tiplerine Göre Değişim Mantığı\",\"level\":2}},{\"id\":\"m5lzm0000h\",\"type\":\"table\",\"data\":{\"withHeadings\":true,\"content\":[[\"<b>Filtre tipi</b>\",\"<b>Genel özellik</b>\",\"<b>Bakım yaklaşımı</b>\"],[\"Kâğıt hava filtresi\",\"Tek kullanımlık, kıvrımlı elemandır\",\"Temizlenmez, periyoda göre değiştirilir\"],[\"Yağlı kâğıt / viskoz hava filtresi\",\"Yüzeyi tozu tutan özel yağla kaplıdır\",\"Basınçlı hava ile temizlenmez, üretici belirtmişse değiştirilir\"],[\"Sünger hava filtresi\",\"Köpük yapıdadır\",\"Üretici izin veriyorsa yıkanıp yağlanır, hasarlıysa değişir\"],[\"Kartuş yağ filtresi\",\"Dışı metal veya plastik gövdelidir\",\"Yağ değişimi bakımında kılavuza göre yenilenir\"],[\"Yağ süzgeci\",\"Metal ağ yapıdadır\",\"Kılavuzdaki aralıkta temizlenir, hasarlıysa yenilenir\"]]}},{\"id\":\"m5lzm0000i\",\"type\":\"header\",\"data\":{\"text\":\"Doğru Filtreyi Seçerken Nelere Bakılmalı?\",\"level\":2}},{\"id\":\"m5lzm0000j\",\"type\":\"paragraph\",\"data\":{\"text\":\"Filtre seçiminde en önemli ölçüt model uyumudur. Gövde boyutu, conta yapısı ve diş ölçüsü yanlış olan bir yağ filtresi sızıntıya, uyumsuz bir hava filtresi ise kaçak havaya neden olur. Ürün adında modeliniz açıkça yazılı olan parçaları tercih edin.\"}},{\"id\":\"m5lzm0000k\",\"type\":\"image\",\"data\":{\"file\":{\"url\":\"__IMG_collage__\"},\"caption\":\"Hava ve yağ filtresi seçenekleri – Soydaş Motosiklet\",\"withBorder\":false,\"stretched\":false,\"withBackground\":false}},{\"id\":\"m5lzm0000l\",\"type\":\"paragraph\",\"data\":{\"text\":\"Örneğin Yamaha scooter ve sport modelleri için <a href=\\\"/hiflo-yag-filtresi-hf141-yamaha-x-max-125-2507300-yzf-r25-wr-125-250-400\\\">Hiflo HF141 yağ filtresi</a> ürün adında X-Max 125/250/300/400 ve YZF-R25 gibi modeller belirtilmiştir. X-Max 250 ve 300 sahipleri hava tarafında <a href=\\\"/hiflo-hava-filtresi-hfa4301-yamaha-x-max-250-300\\\">Hiflo HFA4301 hava filtresini</a> inceleyebilir. Honda tarafında <a href=\\\"/monero-hava-filtre-elemani-honda-pcx-2021-2024-2025\\\">Monero Honda PCX hava filtre elemanı</a> 2021-2025 PCX için, <a href=\\\"/hiflo-yag-filtresi-hf103-honda-cb-250-r\\\">Hiflo HF103 yağ filtresi</a> ise Honda CB 250 R için listelenmiştir. Bajaj Pulsar NS 200 kullanıyorsanız <a href=\\\"/boss-hava-filtre-elemani-bs6302-bajaj-pulsar-ns-200-rs-200\\\">Boss BS6302 hava filtre elemanı</a> uyumlu modeller arasında NS 200 ve RS 200'ü sayar.\"}},{\"id\":\"m5lzm0000m\",\"type\":\"paragraph\",\"data\":{\"text\":\"Diğer modeller için <a href=\\\"/yag-filtresi\\\">yağ filtresi</a>, <a href=\\\"/hava-filtre-elemani\\\">hava filtre elemanı</a> ve <a href=\\\"/filtre-grubu\\\">filtre grubu</a> kategorilerine bakabilirsiniz. Değişim sırasında yağ da gerekiyorsa <a href=\\\"/yaglar\\\">motor yağları</a> sayfası işinize yarar.\"}},{\"id\":\"m5lzm0000n\",\"type\":\"header\",\"data\":{\"text\":\"Değişimde Dikkat Edilecek Noktalar\",\"level\":2}},{\"id\":\"m5lzm0000o\",\"type\":\"list\",\"data\":{\"style\":\"ordered\",\"items\":[\"Kılavuzdaki doğru filtre ve yağ tipini, motor soğukken ve araç düz zeminde dururken kontrol edin.\",\"Yağ filtresinin contasını takmadan önce ince bir tabaka yağla nemlendirin; sıkma değeri için kılavuzdaki tork bilgisini kullanın.\",\"Eski filtreyi ve yağı çevreye zarar vermeyecek şekilde, atık toplama noktasına teslim edin.\",\"Hava filtresi kutusunu kapatırken kapak ve kelepçelerin tam oturduğundan emin olun; kaçak hava motora kirli hava girmesine neden olur.\",\"Değişimden sonra motoru çalıştırıp yağ sızıntısı olup olmadığına bakın, ardından yağ seviyesini çubukla kontrol edin.\"]}},{\"id\":\"m5lzm0000p\",\"type\":\"paragraph\",\"data\":{\"text\":\"Scooter kullanıyorsanız aynı bakımda kayış ve makara durumuna da bakmak mantıklıdır. Konuyla ilgili <a href=\\\"/blog/scooter-varyator-bakimi-kayis-makara-ve-debriyaj\\\">scooter varyatör bakımı</a> yazımız bu noktada faydalı olacaktır.\"}},{\"id\":\"m5lzm0000q\",\"type\":\"header\",\"data\":{\"text\":\"Sık Sorulan Sorular\",\"level\":2}},{\"id\":\"m5lzm0000r\",\"type\":\"header\",\"data\":{\"text\":\"Hava filtresini üfleyerek temizleyip tekrar kullanabilir miyim?\",\"level\":3}},{\"id\":\"m5lzm0000s\",\"type\":\"paragraph\",\"data\":{\"text\":\"Filtrenin tipine bağlıdır. Yamaha NMAX kılavuzu yağlı kâğıt tipi elemanın basınçlı havayla temizlenmemesini, Honda PCX125 kılavuzu ise viskoz tip elemanın üflenerek temizlenmemesini söyler. Sünger filtrelerde yıkama izni üreticiye göre değişir; emin değilseniz kılavuza bakın.\"}},{\"id\":\"m5lzm0000t\",\"type\":\"header\",\"data\":{\"text\":\"Yağ değiştirdim, filtreyi de her seferinde değiştirmem gerekir mi?\",\"level\":3}},{\"id\":\"m5lzm0000u\",\"type\":\"paragraph\",\"data\":{\"text\":\"Bu da modele bağlıdır. Bazı araçlarda filtre her yağ değişiminde yenilenir, bazılarında ise süzgeç temizlenir veya filtre belirli aralıklarla değişir. Kesin bilgi için aracınızın periyodik bakım tablosunu inceleyin.\"}},{\"id\":\"m5lzm0000v\",\"type\":\"header\",\"data\":{\"text\":\"Araç az kullanılıyorsa filtre değişimi gerekir mi?\",\"level\":3}},{\"id\":\"m5lzm0000w\",\"type\":\"paragraph\",\"data\":{\"text\":\"Evet. Yağ zamanla kullanılmasa bile yaşlanır; üreticilerin bakım tabloları genellikle kilometreye ek olarak süre sınırı da koyar. Honda PCX kılavuzundaki motor yağı kalemi için süre bilgisi verilmesi buna örnektir. Filtreleri de yağ bakımıyla birlikte düşünmek doğru olur.\"}},{\"id\":\"m5lzm0000x\",\"type\":\"paragraph\",\"data\":{\"text\":\"Özetle hava ve yağ filtresi değişimini belirleyen şey tek bir rakam değil; aracınızın kılavuzu, kullanım koşulları ve filtrenin tipidir. Doğru parçayı seçmek veya aracınıza hangi filtrenin uygun olduğunu sormak için <a href=\\\"/pages/iletisim\\\">bizimle iletişime geçebilirsiniz</a>. Model rehberleri için Yamaha NMAX 125 bakım ve yedek parça rehberini de inceleyebilirsiniz.\"}}],\"version\":\"2.28.2\"}",
+  "removedLinks": []
+}
