@@ -1,0 +1,394 @@
+{
+  "topic": "Motosiklet Bujisi Ne Zaman Değişir? Buji Seçimi",
+  "approved": false,
+  "qualityIssues": [],
+  "words": 876,
+  "createdAt": "2026-12-24T09:24:24.765Z",
+  "model": "claude-sonnet-5-6",
+  "title": "Motosiklet Bujisi Ne Zaman Değişir? Buji Seçimi",
+  "slug": "motosiklet-bujisi-ne-zaman-degisir-buji-secimi",
+  "shortDescription": "Motosiklet bujisinin ne zaman değişmesi gerektiğini, arıza belirtilerini, buji kodlarını ve modelinize uygun buji seçiminin püf noktalarını öğrenin.",
+  "seoTitle": "Motosiklet Bujisi Ne Zaman Değişir? | Soydaş Motosiklet",
+  "seoDescription": "Motosiklet bujisi ne zaman değişir? Arıza belirtileri, kullanım kılavuzu aralıkları, NGK buji kodlarının okunuşu ve modele uygun buji seçimi rehberi.",
+  "images": {
+    "cover": "cover.jpg",
+    "inline": "inline.jpg",
+    "collage": "collage.jpg"
+  },
+  "coverPhoto": {
+    "provider": "gemini",
+    "id": "cover",
+    "user": "Gemini",
+    "link": ""
+  },
+  "blocks": [
+    {
+      "id": "cuq7u00001",
+      "type": "paragraph",
+      "data": {
+        "text": "<i>Yayın tarihi: __YAYIN__</i>"
+      }
+    },
+    {
+      "id": "cuq7u00002",
+      "type": "paragraph",
+      "data": {
+        "text": "Buji küçük bir parçadır, ancak motorun çalışması ona bağlıdır. Silindire alınan yakıt ve hava karışımını kıvılcımla ateşler. Elektrotları aşındığında veya üzerinde birikinti oluştuğunda ilk çalıştırma, rölanti ve gaz tepkisi bundan etkilenebilir. Bu rehberde bujinin ne zaman kontrol edilip değiştirileceğini, hangi belirtilere dikkat etmeniz gerektiğini ve doğru bujiyi nasıl seçeceğinizi bulabilirsiniz."
+      }
+    },
+    {
+      "id": "cuq7u00003",
+      "type": "header",
+      "data": {
+        "text": "Motosiklet Bujisi Ne Zaman Değişir?",
+        "level": 2
+      }
+    },
+    {
+      "id": "cuq7u00004",
+      "type": "paragraph",
+      "data": {
+        "text": "Her motosiklet için geçerli tek bir kilometre değeri yoktur. Aralık; motorun yapısına, buji tipine, model yılına ve aracın satıldığı pazara göre farklılaşabilir. Bu nedenle ilk başvuracağınız kaynak, aracınızın <b>kullanım kılavuzundaki bakım tablosu</b> olmalıdır."
+      }
+    },
+    {
+      "id": "cuq7u00005",
+      "type": "paragraph",
+      "data": {
+        "text": "Yamaha XMAX örneği bu farkı iyi gösterir. Yamaha XMAX kullanım kılavuzunun bir sürümünde buji 12.000 ve 24.000 km'de değiştirilecek parçalar arasındadır; ara bakımlarda ise durumu kontrol edilir, tırnak aralığı ayarlanır ve temizlenir. Farklı pazarlara ait kılavuzlarda bakım kilometreleri değişebildiği için bu değeri başka bir araca, hatta her XMAX'e doğrudan uygulamayın."
+      }
+    },
+    {
+      "id": "cuq7u00006",
+      "type": "paragraph",
+      "data": {
+        "text": "Bakım kilometresini beklemeden kontrol gerektiren durumlar da vardır. Yamaha kılavuzları, elektrot erimesi (aşınması) ile aşırı karbon veya başka birikintiler görülen bujinin değiştirilmesi gerektiğini belirtir."
+      }
+    },
+    {
+      "id": "cuq7u00007",
+      "type": "header",
+      "data": {
+        "text": "Buji Arızasının Belirtileri",
+        "level": 2
+      }
+    },
+    {
+      "id": "cuq7u00008",
+      "type": "paragraph",
+      "data": {
+        "text": "Aşağıdaki şikâyetler bujiden kaynaklanabilir. Yine de aynı belirtiler akü, yakıt sistemi, hava filtresi veya ateşleme bobini sorunlarında da görülebilir:"
+      }
+    },
+    {
+      "id": "cuq7u00009",
+      "type": "list",
+      "data": {
+        "style": "unordered",
+        "items": [
+          "Motorun zor çalışması veya uzun süre marş istemesi",
+          "Rölantide düzensizlik ve teklemeler",
+          "Gaz açıldığında gecikme veya kesik kesik hızlanma",
+          "Performansta hissedilir düşüş",
+          "Yakıt tüketiminde alışılmadık artış"
+        ]
+      }
+    },
+    {
+      "id": "cuq7u0000a",
+      "type": "paragraph",
+      "data": {
+        "text": "Yalnızca belirtiye bakarak parça değiştirmek yerine bujiyi söküp incelemek daha sağlıklıdır. <a href=\"/hava-filtre-elemani\">Hava filtresi elemanının</a> durumunu da aynı sırada gözden geçirmek yerinde olur."
+      }
+    },
+    {
+      "id": "cuq7u0000b",
+      "type": "header",
+      "data": {
+        "text": "Buji Ucu Ne Anlatır?",
+        "level": 3
+      }
+    },
+    {
+      "id": "cuq7u0000c",
+      "type": "table",
+      "data": {
+        "withHeadings": true,
+        "content": [
+          [
+            "<b>Görünüm</b>",
+            "<b>Olası anlamı</b>",
+            "<b>Ne yapılmalı?</b>"
+          ],
+          [
+            "Açık kahverengi veya gri",
+            "Genellikle sağlıklı yanma",
+            "Bakım tablosuna göre takibe devam edin"
+          ],
+          [
+            "Siyah, kuru kurum",
+            "Zengin karışım veya eksik yanma olabilir",
+            "Hava filtresi ve yakıt sistemini kontrol ettirin"
+          ],
+          [
+            "Islak uç",
+            "Yakıt veya yağ bulaşmış olabilir",
+            "Nedenini araştırmadan yalnızca buji değiştirmeyin"
+          ],
+          [
+            "Beyaz, kabarcıklı yüzey",
+            "Aşırı ısınma belirtisi olabilir",
+            "Servise başvurun, buji ısı değerini doğrulayın"
+          ],
+          [
+            "Aşınmış elektrot",
+            "Buji ömrünü tamamlıyor",
+            "Uygun tipte yenisiyle değiştirin"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuq7v0000d",
+      "type": "image",
+      "data": {
+        "file": {
+          "url": "__IMG_inline__"
+        },
+        "caption": "Kullanılmış bujinin ucu, motorun durumu hakkında ipucu verir.",
+        "withBorder": false,
+        "stretched": false,
+        "withBackground": false
+      }
+    },
+    {
+      "id": "cuq7v0000e",
+      "type": "header",
+      "data": {
+        "text": "Buji Kodu Nasıl Okunur?",
+        "level": 2
+      }
+    },
+    {
+      "id": "cuq7v0000f",
+      "type": "paragraph",
+      "data": {
+        "text": "Buji üzerindeki harf ve rakamlar, parçanın teknik özelliklerini anlatır. NGK'nin kodlama düzeninde öne çıkan noktalar şunlardır:"
+      }
+    },
+    {
+      "id": "cuq7v0000g",
+      "type": "list",
+      "data": {
+        "style": "unordered",
+        "items": [
+          "<b>Ortadaki rakam ısı değeridir.</b> Yarış bujileri dışındaki NGK kodlarında rakam büyüdükçe buji daha “soğuk” olur, yani ısıyı daha hızlı uzaklaştırır.",
+          "<b>R harfi</b>, elektriksel paraziti azaltan dirençli yapıyı ifade eder.",
+          "<b>Tireden sonraki rakam</b> tırnak aralığıyla ilgilidir.",
+          "<b>IX eki</b>, CR9EIX örneğinde olduğu gibi iridyum uçlu seriyi gösterir."
+        ]
+      }
+    },
+    {
+      "id": "cuq7v0000h",
+      "type": "paragraph",
+      "data": {
+        "text": "Isı değeri kıvılcımın gücünü göstermez. Birbirine benzeyen iki kod; diş yapısı, diş uzunluğu veya ısı değeri bakımından farklı olabilir. Bir bujinin yuvaya girmesi, o motora uygun olduğu anlamına gelmez. Markalar arasında numaralandırma da değiştiği için yalnızca rakamları eşleştirerek muadil seçmeyin."
+      }
+    },
+    {
+      "id": "cuq7v0000i",
+      "type": "header",
+      "data": {
+        "text": "Standart mı, İridyum mu?",
+        "level": 2
+      }
+    },
+    {
+      "id": "cuq7v0000j",
+      "type": "paragraph",
+      "data": {
+        "text": "Standart bujiler yaygın ve pratik bir seçenektir. İridyum bujilerde ise aşınmaya dayanıklı, ince bir merkez elektrot kullanılır. Ancak iridyum buji takmak tek başına belirgin bir güç artışı sağlamaz ve mevcut bir arızayı gidermez."
+      }
+    },
+    {
+      "id": "cuq7v0000k",
+      "type": "paragraph",
+      "data": {
+        "text": "Seçimde öncelik malzeme değil, <b>uyumluluktur</b>. Kılavuzda belirtilen kodu esas alın. İridyum bir alternatife geçecekseniz diş ölçüsü, ısı değeri ve direnç yapısının aracınıza uygunluğunu doğrulayın. Örnek olarak <a href=\"/ngk-buji-cr9e\">NGK CR9E buji</a> ile <a href=\"/ngk-buji-iridyum-cr9eix\">NGK CR9EIX iridyum buji</a> ürünlerini, aracınız bu kodu kullanıyorsa değerlendirebilirsiniz."
+      }
+    },
+    {
+      "id": "cuq7v0000l",
+      "type": "image",
+      "data": {
+        "file": {
+          "url": "__IMG_collage__"
+        },
+        "caption": "Buji ve buji anahtarı seçenekleri – Soydaş Motosiklet",
+        "withBorder": false,
+        "stretched": false,
+        "withBackground": false
+      }
+    },
+    {
+      "id": "cuq7v0000m",
+      "type": "header",
+      "data": {
+        "text": "Modelinize Uygun Buji Seçimi",
+        "level": 2
+      }
+    },
+    {
+      "id": "cuq7v0000n",
+      "type": "paragraph",
+      "data": {
+        "text": "Aşağıdaki tabloda, ürün adında uyumlu olduğu model belirtilen bazı seçenekler yer alıyor. Sipariş öncesinde model yılınızı mutlaka karşılaştırın."
+      }
+    },
+    {
+      "id": "cuq7v0000o",
+      "type": "table",
+      "data": {
+        "withHeadings": true,
+        "content": [
+          [
+            "<b>Ürün</b>",
+            "<b>Ürün adında belirtilen uyum</b>"
+          ],
+          [
+            "<a href=\"/ngk-buji-lmar8l-9-honda-pcx-2021-2024\">NGK LMAR8L-9</a>",
+            "Honda PCX 2021–2024"
+          ],
+          [
+            "<a href=\"/ngk-buji-lmar8a-9-4313-yamaha-yzf-r25-2019-2023-mt25-2019-2023-x-max-300-2018-2022-honda-nss-250-300-2018-2020\">NGK LMAR8A-9</a>",
+            "Yamaha YZF-R25 ve MT-25 2019–2023, X-Max 300 2018–2022, Honda NSS 250/300 2018–2020"
+          ],
+          [
+            "<a href=\"/marshal-buji-b8-tc-9-cpr8ea-9-honda-dio-cbf-150-cb-125e-spacy-alpha-activa-s\">Marshal B8 TC-9 (CPR8EA-9)</a>",
+            "Honda Dio, CBF 150, CB 125E, Spacy, Alpha, Activa S"
+          ],
+          [
+            "<a href=\"/tvs-buji-orjinal---tvs-raider-125-k6011090\">TVS orijinal buji</a>",
+            "TVS Raider 125"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuq7v0000p",
+      "type": "paragraph",
+      "data": {
+        "text": "Bazı motorlarda birden fazla buji bulunur. Örneğin Bajaj Pulsar NS 200 için <a href=\"/bajaj-orta-buji-jl351218-orjinal-bajaj-pulsar-ns-200-rs-200\">orta buji</a> ve <a href=\"/bajaj-pulsar-ns-200-yan-buji-orjinal\">yan buji</a> ayrı ürünlerdir; sipariş verirken konumu karıştırmayın. Diğer ateşleme parçaları için <a href=\"/buji-ve-atesleme-grubu-2\">buji ve ateşleme grubu</a> kategorisine, marka bazlı seçenekler için <a href=\"/ngk\">NGK ürünlerine</a> göz atabilirsiniz."
+      }
+    },
+    {
+      "id": "cuq7v0000q",
+      "type": "header",
+      "data": {
+        "text": "Buji Değişiminde Dikkat Edilmesi Gerekenler",
+        "level": 2
+      }
+    },
+    {
+      "id": "cuq7v0000r",
+      "type": "paragraph",
+      "data": {
+        "text": "Buji erişimi kolay olan araçlarda değişim kısa bir işlemdir. Deneyiminiz veya uygun aletiniz yoksa işi servise bırakın. Kendiniz yapacaksanız şu sırayı izleyin:"
+      }
+    },
+    {
+      "id": "cuq7v0000s",
+      "type": "list",
+      "data": {
+        "style": "ordered",
+        "items": [
+          "Kontağı kapatın ve motorun tamamen soğumasını bekleyin.",
+          "Buji başlığını kablosundan çekmeden, başlığın kendisinden tutarak çıkarın.",
+          "Yuvanın çevresindeki kir ve tozu temizleyin.",
+          "Uygun ölçüde buji anahtarıyla eski bujiyi sökün.",
+          "Yeni bujinin kodunu ve tırnak aralığını kılavuzdaki değerle karşılaştırın.",
+          "Dişleri zorlamamak için bujiyi önce elle vidalayın.",
+          "Kılavuzdaki sıkma torkunu uygulayıp başlığı yerine tam oturtun."
+        ]
+      }
+    },
+    {
+      "id": "cuq7v0000t",
+      "type": "paragraph",
+      "data": {
+        "text": "Tırnak aralığı modele göre kontrol edilmelidir. Örneğin Yamaha'nın CZD300-A (XMAX) kullanım kılavuzunda NGK LMAR8A-9 buji için 0,8–0,9 mm değeri verilir. İnce uçlu iridyum bujilerde elektrotu zorlamamaya özellikle özen gösterin."
+      }
+    },
+    {
+      "id": "cuq7v0000u",
+      "type": "paragraph",
+      "data": {
+        "text": "Alet tarafında, ürün adındaki uyuma göre PCX 2021–2025 için <a href=\"/gear5-buji-anahtari-14mm-honda-pcx-2021-2025\">14 mm buji anahtarı</a>, scooter, CG ve Cub tipi motorlar için <a href=\"/gear5-buji-anahtari-scooter-cg-cub\">Gear5 buji anahtarı</a> seçeneklerine bakabilirsiniz. Başlık çatlamış veya gevşemişse onu da yenilemeyi düşünün."
+      }
+    },
+    {
+      "id": "cuq7v0000v",
+      "type": "header",
+      "data": {
+        "text": "Sık Sorulan Sorular",
+        "level": 2
+      }
+    },
+    {
+      "id": "cuq7v0000w",
+      "type": "header",
+      "data": {
+        "text": "Buji temizlenip tekrar kullanılabilir mi?",
+        "level": 3
+      }
+    },
+    {
+      "id": "cuq7v0000x",
+      "type": "paragraph",
+      "data": {
+        "text": "Elektrotu sağlam, yalnızca hafif birikintili bir buji, kılavuz izin veriyorsa temizlenip tırnak aralığı kontrol edilerek kullanılabilir. Aşınmış, hasarlı, yoğun kurumlu veya porseleni çatlak bujiyi değiştirin."
+      }
+    },
+    {
+      "id": "cuq7v0000y",
+      "type": "header",
+      "data": {
+        "text": "Az kullanılan motosiklette buji kontrol edilmeli mi?",
+        "level": 3
+      }
+    },
+    {
+      "id": "cuq7v0000z",
+      "type": "paragraph",
+      "data": {
+        "text": "Evet. Bakım tablolarında kilometrenin yanında zamana bağlı kontroller de bulunabilir. Uzun süre bekleyen veya sık sık kısa mesafede kullanılan araçlarda kılavuzunuzdaki takvimi takip edin."
+      }
+    },
+    {
+      "id": "cuq7v00010",
+      "type": "header",
+      "data": {
+        "text": "Yeni buji takıldı ama motor hâlâ tekliyor, neden?",
+        "level": 3
+      }
+    },
+    {
+      "id": "cuq7v00011",
+      "type": "paragraph",
+      "data": {
+        "text": "Sorun buji başlığı, ateşleme bobini, yakıt veya hava sistemi ya da elektrik tesisatından kaynaklanıyor olabilir. Yanlış kodlu buji takılmadığını doğruladıktan sonra arıza tespiti yaptırın."
+      }
+    },
+    {
+      "id": "cuq7v00012",
+      "type": "paragraph",
+      "data": {
+        "text": "Özetle bujiyi bakım tablosuna göre kontrol edin, belirtileri göz ardı etmeyin ve yeni parçayı modelinize uygun kodla seçin. Uygun buji konusunda emin değilseniz aracınızın marka, model ve yıl bilgisiyle <a href=\"/pages/iletisim\">bizimle iletişime geçebilirsiniz</a>."
+      }
+    }
+  ],
+  "contentHtml": "<html lang=\"en\">\n          <style>.ikas-editor-v1>table,td,th{border:1px solid #e8e8eb;border-collapse:collapse;font-size:14px}.ikas-editor-v1>th,td{padding:6px 12px}.ikas-editor-v1 ul,.ikas-editor-v1 ol{padding-left:20px}.ikas-editor-v1 ul li{list-style-type:disc;margin:8px 0 8px 16px}.ikas-editor-v1 ol li{list-style-type:decimal;margin:8px 0 8px 16px}.ikas-editor-v1 li{margin:8px 0 8px 16px}.ikas-editor-v1 code{display:block;white-space:pre-wrap}.ikas-editor-v1 blockquote{margin-inline-start:0;border-left:3px solid rgb(41 41 41);padding-left:23px}.ikas-editor-v1 figure{margin-inline:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:0;width:100%}.ikas-editor-v1 img{max-width:800px;object-fit:cover;object-position:center}.ikas-editor-v1 img.img-bg{padding:1.5em!important;background:#cdd1e0!important}.ikas-editor-v1 img.img-fullwidth{width:100%!important;max-width:100%!important;margin:0 auto!important}.ikas-editor-v1 figcaption{text-align:center;padding-top:6px;word-break:break-word;font-size:12px;background:0 0;z-index:{};}.ikas-editor-v1 .embed-youtube{width:100%;height:400px}.ikas-editor-v1 a{color:#0070f3;text-decoration:underline;cursor:pointer}.ikas-editor-v1 a:hover{opacity:.8}.products-container{display:flex;flex-direction:column;gap:10px}.product-block-container{margin:0 auto;cursor:pointer;flex:1;display:flex;gap:20px;padding:10px 0}.product-image{width:120px;height:120px;object-fit:cover;border-radius:4px;flex-shrink:0}.product-name{font-size:15px;font-weight:500;width:100%;margin:0 0 4px}.product-brand{font-size:13px;font-weight:400;color:#adb5bd;margin:0 0 4px}.product-discount-price,.product-price{width:fit-content;font-size:16px;font-weight:500;color:#000}.product-price{margin:6px 0 0}.product-discount-price{margin:6px 8px 0 0;text-decoration:line-through}.ikas-editor-v1 table b{font-weight:bold}.ikas-editor-v1 table i{font-style:italic}</style>\n          <div class=\"ikas-editor-v1\">\n          <p class=\"editor-paragraph\"> <i>Yayın tarihi: __YAYIN__</i> </p><p class=\"editor-paragraph\"> Buji küçük bir parçadır, ancak motorun çalışması ona bağlıdır. Silindire alınan yakıt ve hava karışımını kıvılcımla ateşler. Elektrotları aşındığında veya üzerinde birikinti oluştuğunda ilk çalıştırma, rölanti ve gaz tepkisi bundan etkilenebilir. Bu rehberde bujinin ne zaman kontrol edilip değiştirileceğini, hangi belirtilere dikkat etmeniz gerektiğini ve doğru bujiyi nasıl seçeceğinizi bulabilirsiniz. </p><h2>Motosiklet Bujisi Ne Zaman Değişir?</h2><p class=\"editor-paragraph\"> Her motosiklet için geçerli tek bir kilometre değeri yoktur. Aralık; motorun yapısına, buji tipine, model yılına ve aracın satıldığı pazara göre farklılaşabilir. Bu nedenle ilk başvuracağınız kaynak, aracınızın <b>kullanım kılavuzundaki bakım tablosu</b> olmalıdır. </p><p class=\"editor-paragraph\"> Yamaha XMAX örneği bu farkı iyi gösterir. Yamaha XMAX kullanım kılavuzunun bir sürümünde buji 12.000 ve 24.000 km'de değiştirilecek parçalar arasındadır; ara bakımlarda ise durumu kontrol edilir, tırnak aralığı ayarlanır ve temizlenir. Farklı pazarlara ait kılavuzlarda bakım kilometreleri değişebildiği için bu değeri başka bir araca, hatta her XMAX'e doğrudan uygulamayın. </p><p class=\"editor-paragraph\"> Bakım kilometresini beklemeden kontrol gerektiren durumlar da vardır. Yamaha kılavuzları, elektrot erimesi (aşınması) ile aşırı karbon veya başka birikintiler görülen bujinin değiştirilmesi gerektiğini belirtir. </p><h2>Buji Arızasının Belirtileri</h2><p class=\"editor-paragraph\"> Aşağıdaki şikâyetler bujiden kaynaklanabilir. Yine de aynı belirtiler akü, yakıt sistemi, hava filtresi veya ateşleme bobini sorunlarında da görülebilir: </p><ul><li>Motorun zor çalışması veya uzun süre marş istemesi</li><li>Rölantide düzensizlik ve teklemeler</li><li>Gaz açıldığında gecikme veya kesik kesik hızlanma</li><li>Performansta hissedilir düşüş</li><li>Yakıt tüketiminde alışılmadık artış</li></ul><p class=\"editor-paragraph\"> Yalnızca belirtiye bakarak parça değiştirmek yerine bujiyi söküp incelemek daha sağlıklıdır. <a href=\"/hava-filtre-elemani\">Hava filtresi elemanının</a> durumunu da aynı sırada gözden geçirmek yerinde olur. </p><h3>Buji Ucu Ne Anlatır?</h3><table><tbody><tr><td><b>Görünüm</b></td><td><b>Olası anlamı</b></td><td><b>Ne yapılmalı?</b></td></tr><tr><td>Açık kahverengi veya gri</td><td>Genellikle sağlıklı yanma</td><td>Bakım tablosuna göre takibe devam edin</td></tr><tr><td>Siyah, kuru kurum</td><td>Zengin karışım veya eksik yanma olabilir</td><td>Hava filtresi ve yakıt sistemini kontrol ettirin</td></tr><tr><td>Islak uç</td><td>Yakıt veya yağ bulaşmış olabilir</td><td>Nedenini araştırmadan yalnızca buji değiştirmeyin</td></tr><tr><td>Beyaz, kabarcıklı yüzey</td><td>Aşırı ısınma belirtisi olabilir</td><td>Servise başvurun, buji ısı değerini doğrulayın</td></tr><tr><td>Aşınmış elektrot</td><td>Buji ömrünü tamamlıyor</td><td>Uygun tipte yenisiyle değiştirin</td></tr></tbody></table><figure class=\"editor-fig-img\"><img class=\"editor-img   \" src=\"__IMG_inline__\" alt=\"Kullanılmış bujinin ucu, motorun durumu hakkında ipucu verir.\" width=\"1080\" height=\"675\" style=\"max-width: 100%; aspect-ratio: 1080 / 675;\"><figcaption class=\"editor-fig-cap\">Kullanılmış bujinin ucu, motorun durumu hakkında ipucu verir.</figcaption></figure><h2>Buji Kodu Nasıl Okunur?</h2><p class=\"editor-paragraph\"> Buji üzerindeki harf ve rakamlar, parçanın teknik özelliklerini anlatır. NGK'nin kodlama düzeninde öne çıkan noktalar şunlardır: </p><ul><li><b>Ortadaki rakam ısı değeridir.</b> Yarış bujileri dışındaki NGK kodlarında rakam büyüdükçe buji daha “soğuk” olur, yani ısıyı daha hızlı uzaklaştırır.</li><li><b>R harfi</b>, elektriksel paraziti azaltan dirençli yapıyı ifade eder.</li><li><b>Tireden sonraki rakam</b> tırnak aralığıyla ilgilidir.</li><li><b>IX eki</b>, CR9EIX örneğinde olduğu gibi iridyum uçlu seriyi gösterir.</li></ul><p class=\"editor-paragraph\"> Isı değeri kıvılcımın gücünü göstermez. Birbirine benzeyen iki kod; diş yapısı, diş uzunluğu veya ısı değeri bakımından farklı olabilir. Bir bujinin yuvaya girmesi, o motora uygun olduğu anlamına gelmez. Markalar arasında numaralandırma da değiştiği için yalnızca rakamları eşleştirerek muadil seçmeyin. </p><h2>Standart mı, İridyum mu?</h2><p class=\"editor-paragraph\"> Standart bujiler yaygın ve pratik bir seçenektir. İridyum bujilerde ise aşınmaya dayanıklı, ince bir merkez elektrot kullanılır. Ancak iridyum buji takmak tek başına belirgin bir güç artışı sağlamaz ve mevcut bir arızayı gidermez. </p><p class=\"editor-paragraph\"> Seçimde öncelik malzeme değil, <b>uyumluluktur</b>. Kılavuzda belirtilen kodu esas alın. İridyum bir alternatife geçecekseniz diş ölçüsü, ısı değeri ve direnç yapısının aracınıza uygunluğunu doğrulayın. Örnek olarak <a href=\"/ngk-buji-cr9e\">NGK CR9E buji</a> ile <a href=\"/ngk-buji-iridyum-cr9eix\">NGK CR9EIX iridyum buji</a> ürünlerini, aracınız bu kodu kullanıyorsa değerlendirebilirsiniz. </p><figure class=\"editor-fig-img\"><img class=\"editor-img   \" src=\"__IMG_collage__\" alt=\"Buji ve buji anahtarı seçenekleri – Soydaş Motosiklet\" width=\"1080\" height=\"360\" style=\"max-width: 100%; aspect-ratio: 1080 / 360;\"><figcaption class=\"editor-fig-cap\">Buji ve buji anahtarı seçenekleri – Soydaş Motosiklet</figcaption></figure><h2>Modelinize Uygun Buji Seçimi</h2><p class=\"editor-paragraph\"> Aşağıdaki tabloda, ürün adında uyumlu olduğu model belirtilen bazı seçenekler yer alıyor. Sipariş öncesinde model yılınızı mutlaka karşılaştırın. </p><table><tbody><tr><td><b>Ürün</b></td><td><b>Ürün adında belirtilen uyum</b></td></tr><tr><td><a href=\"/ngk-buji-lmar8l-9-honda-pcx-2021-2024\">NGK LMAR8L-9</a></td><td>Honda PCX 2021–2024</td></tr><tr><td><a href=\"/ngk-buji-lmar8a-9-4313-yamaha-yzf-r25-2019-2023-mt25-2019-2023-x-max-300-2018-2022-honda-nss-250-300-2018-2020\">NGK LMAR8A-9</a></td><td>Yamaha YZF-R25 ve MT-25 2019–2023, X-Max 300 2018–2022, Honda NSS 250/300 2018–2020</td></tr><tr><td><a href=\"/marshal-buji-b8-tc-9-cpr8ea-9-honda-dio-cbf-150-cb-125e-spacy-alpha-activa-s\">Marshal B8 TC-9 (CPR8EA-9)</a></td><td>Honda Dio, CBF 150, CB 125E, Spacy, Alpha, Activa S</td></tr><tr><td><a href=\"/tvs-buji-orjinal---tvs-raider-125-k6011090\">TVS orijinal buji</a></td><td>TVS Raider 125</td></tr></tbody></table><p class=\"editor-paragraph\"> Bazı motorlarda birden fazla buji bulunur. Örneğin Bajaj Pulsar NS 200 için <a href=\"/bajaj-orta-buji-jl351218-orjinal-bajaj-pulsar-ns-200-rs-200\">orta buji</a> ve <a href=\"/bajaj-pulsar-ns-200-yan-buji-orjinal\">yan buji</a> ayrı ürünlerdir; sipariş verirken konumu karıştırmayın. Diğer ateşleme parçaları için <a href=\"/buji-ve-atesleme-grubu-2\">buji ve ateşleme grubu</a> kategorisine, marka bazlı seçenekler için <a href=\"/ngk\">NGK ürünlerine</a> göz atabilirsiniz. </p><h2>Buji Değişiminde Dikkat Edilmesi Gerekenler</h2><p class=\"editor-paragraph\"> Buji erişimi kolay olan araçlarda değişim kısa bir işlemdir. Deneyiminiz veya uygun aletiniz yoksa işi servise bırakın. Kendiniz yapacaksanız şu sırayı izleyin: </p><ol><li>Kontağı kapatın ve motorun tamamen soğumasını bekleyin.</li><li>Buji başlığını kablosundan çekmeden, başlığın kendisinden tutarak çıkarın.</li><li>Yuvanın çevresindeki kir ve tozu temizleyin.</li><li>Uygun ölçüde buji anahtarıyla eski bujiyi sökün.</li><li>Yeni bujinin kodunu ve tırnak aralığını kılavuzdaki değerle karşılaştırın.</li><li>Dişleri zorlamamak için bujiyi önce elle vidalayın.</li><li>Kılavuzdaki sıkma torkunu uygulayıp başlığı yerine tam oturtun.</li></ol><p class=\"editor-paragraph\"> Tırnak aralığı modele göre kontrol edilmelidir. Örneğin Yamaha'nın CZD300-A (XMAX) kullanım kılavuzunda NGK LMAR8A-9 buji için 0,8–0,9 mm değeri verilir. İnce uçlu iridyum bujilerde elektrotu zorlamamaya özellikle özen gösterin. </p><p class=\"editor-paragraph\"> Alet tarafında, ürün adındaki uyuma göre PCX 2021–2025 için <a href=\"/gear5-buji-anahtari-14mm-honda-pcx-2021-2025\">14 mm buji anahtarı</a>, scooter, CG ve Cub tipi motorlar için <a href=\"/gear5-buji-anahtari-scooter-cg-cub\">Gear5 buji anahtarı</a> seçeneklerine bakabilirsiniz. Başlık çatlamış veya gevşemişse onu da yenilemeyi düşünün. </p><h2>Sık Sorulan Sorular</h2><h3>Buji temizlenip tekrar kullanılabilir mi?</h3><p class=\"editor-paragraph\"> Elektrotu sağlam, yalnızca hafif birikintili bir buji, kılavuz izin veriyorsa temizlenip tırnak aralığı kontrol edilerek kullanılabilir. Aşınmış, hasarlı, yoğun kurumlu veya porseleni çatlak bujiyi değiştirin. </p><h3>Az kullanılan motosiklette buji kontrol edilmeli mi?</h3><p class=\"editor-paragraph\"> Evet. Bakım tablolarında kilometrenin yanında zamana bağlı kontroller de bulunabilir. Uzun süre bekleyen veya sık sık kısa mesafede kullanılan araçlarda kılavuzunuzdaki takvimi takip edin. </p><h3>Yeni buji takıldı ama motor hâlâ tekliyor, neden?</h3><p class=\"editor-paragraph\"> Sorun buji başlığı, ateşleme bobini, yakıt veya hava sistemi ya da elektrik tesisatından kaynaklanıyor olabilir. Yanlış kodlu buji takılmadığını doğruladıktan sonra arıza tespiti yaptırın. </p><p class=\"editor-paragraph\"> Özetle bujiyi bakım tablosuna göre kontrol edin, belirtileri göz ardı etmeyin ve yeni parçayı modelinize uygun kodla seçin. Uygun buji konusunda emin değilseniz aracınızın marka, model ve yıl bilgisiyle <a href=\"/pages/iletisim\">bizimle iletişime geçebilirsiniz</a>. </p>\n          </div>\n          </html>\n  ",
+  "contentData": "{\"time\":1798104264765,\"blocks\":[{\"id\":\"cuq7u00001\",\"type\":\"paragraph\",\"data\":{\"text\":\"<i>Yayın tarihi: __YAYIN__</i>\"}},{\"id\":\"cuq7u00002\",\"type\":\"paragraph\",\"data\":{\"text\":\"Buji küçük bir parçadır, ancak motorun çalışması ona bağlıdır. Silindire alınan yakıt ve hava karışımını kıvılcımla ateşler. Elektrotları aşındığında veya üzerinde birikinti oluştuğunda ilk çalıştırma, rölanti ve gaz tepkisi bundan etkilenebilir. Bu rehberde bujinin ne zaman kontrol edilip değiştirileceğini, hangi belirtilere dikkat etmeniz gerektiğini ve doğru bujiyi nasıl seçeceğinizi bulabilirsiniz.\"}},{\"id\":\"cuq7u00003\",\"type\":\"header\",\"data\":{\"text\":\"Motosiklet Bujisi Ne Zaman Değişir?\",\"level\":2}},{\"id\":\"cuq7u00004\",\"type\":\"paragraph\",\"data\":{\"text\":\"Her motosiklet için geçerli tek bir kilometre değeri yoktur. Aralık; motorun yapısına, buji tipine, model yılına ve aracın satıldığı pazara göre farklılaşabilir. Bu nedenle ilk başvuracağınız kaynak, aracınızın <b>kullanım kılavuzundaki bakım tablosu</b> olmalıdır.\"}},{\"id\":\"cuq7u00005\",\"type\":\"paragraph\",\"data\":{\"text\":\"Yamaha XMAX örneği bu farkı iyi gösterir. Yamaha XMAX kullanım kılavuzunun bir sürümünde buji 12.000 ve 24.000 km'de değiştirilecek parçalar arasındadır; ara bakımlarda ise durumu kontrol edilir, tırnak aralığı ayarlanır ve temizlenir. Farklı pazarlara ait kılavuzlarda bakım kilometreleri değişebildiği için bu değeri başka bir araca, hatta her XMAX'e doğrudan uygulamayın.\"}},{\"id\":\"cuq7u00006\",\"type\":\"paragraph\",\"data\":{\"text\":\"Bakım kilometresini beklemeden kontrol gerektiren durumlar da vardır. Yamaha kılavuzları, elektrot erimesi (aşınması) ile aşırı karbon veya başka birikintiler görülen bujinin değiştirilmesi gerektiğini belirtir.\"}},{\"id\":\"cuq7u00007\",\"type\":\"header\",\"data\":{\"text\":\"Buji Arızasının Belirtileri\",\"level\":2}},{\"id\":\"cuq7u00008\",\"type\":\"paragraph\",\"data\":{\"text\":\"Aşağıdaki şikâyetler bujiden kaynaklanabilir. Yine de aynı belirtiler akü, yakıt sistemi, hava filtresi veya ateşleme bobini sorunlarında da görülebilir:\"}},{\"id\":\"cuq7u00009\",\"type\":\"list\",\"data\":{\"style\":\"unordered\",\"items\":[\"Motorun zor çalışması veya uzun süre marş istemesi\",\"Rölantide düzensizlik ve teklemeler\",\"Gaz açıldığında gecikme veya kesik kesik hızlanma\",\"Performansta hissedilir düşüş\",\"Yakıt tüketiminde alışılmadık artış\"]}},{\"id\":\"cuq7u0000a\",\"type\":\"paragraph\",\"data\":{\"text\":\"Yalnızca belirtiye bakarak parça değiştirmek yerine bujiyi söküp incelemek daha sağlıklıdır. <a href=\\\"/hava-filtre-elemani\\\">Hava filtresi elemanının</a> durumunu da aynı sırada gözden geçirmek yerinde olur.\"}},{\"id\":\"cuq7u0000b\",\"type\":\"header\",\"data\":{\"text\":\"Buji Ucu Ne Anlatır?\",\"level\":3}},{\"id\":\"cuq7u0000c\",\"type\":\"table\",\"data\":{\"withHeadings\":true,\"content\":[[\"<b>Görünüm</b>\",\"<b>Olası anlamı</b>\",\"<b>Ne yapılmalı?</b>\"],[\"Açık kahverengi veya gri\",\"Genellikle sağlıklı yanma\",\"Bakım tablosuna göre takibe devam edin\"],[\"Siyah, kuru kurum\",\"Zengin karışım veya eksik yanma olabilir\",\"Hava filtresi ve yakıt sistemini kontrol ettirin\"],[\"Islak uç\",\"Yakıt veya yağ bulaşmış olabilir\",\"Nedenini araştırmadan yalnızca buji değiştirmeyin\"],[\"Beyaz, kabarcıklı yüzey\",\"Aşırı ısınma belirtisi olabilir\",\"Servise başvurun, buji ısı değerini doğrulayın\"],[\"Aşınmış elektrot\",\"Buji ömrünü tamamlıyor\",\"Uygun tipte yenisiyle değiştirin\"]]}},{\"id\":\"cuq7v0000d\",\"type\":\"image\",\"data\":{\"file\":{\"url\":\"__IMG_inline__\"},\"caption\":\"Kullanılmış bujinin ucu, motorun durumu hakkında ipucu verir.\",\"withBorder\":false,\"stretched\":false,\"withBackground\":false}},{\"id\":\"cuq7v0000e\",\"type\":\"header\",\"data\":{\"text\":\"Buji Kodu Nasıl Okunur?\",\"level\":2}},{\"id\":\"cuq7v0000f\",\"type\":\"paragraph\",\"data\":{\"text\":\"Buji üzerindeki harf ve rakamlar, parçanın teknik özelliklerini anlatır. NGK'nin kodlama düzeninde öne çıkan noktalar şunlardır:\"}},{\"id\":\"cuq7v0000g\",\"type\":\"list\",\"data\":{\"style\":\"unordered\",\"items\":[\"<b>Ortadaki rakam ısı değeridir.</b> Yarış bujileri dışındaki NGK kodlarında rakam büyüdükçe buji daha “soğuk” olur, yani ısıyı daha hızlı uzaklaştırır.\",\"<b>R harfi</b>, elektriksel paraziti azaltan dirençli yapıyı ifade eder.\",\"<b>Tireden sonraki rakam</b> tırnak aralığıyla ilgilidir.\",\"<b>IX eki</b>, CR9EIX örneğinde olduğu gibi iridyum uçlu seriyi gösterir.\"]}},{\"id\":\"cuq7v0000h\",\"type\":\"paragraph\",\"data\":{\"text\":\"Isı değeri kıvılcımın gücünü göstermez. Birbirine benzeyen iki kod; diş yapısı, diş uzunluğu veya ısı değeri bakımından farklı olabilir. Bir bujinin yuvaya girmesi, o motora uygun olduğu anlamına gelmez. Markalar arasında numaralandırma da değiştiği için yalnızca rakamları eşleştirerek muadil seçmeyin.\"}},{\"id\":\"cuq7v0000i\",\"type\":\"header\",\"data\":{\"text\":\"Standart mı, İridyum mu?\",\"level\":2}},{\"id\":\"cuq7v0000j\",\"type\":\"paragraph\",\"data\":{\"text\":\"Standart bujiler yaygın ve pratik bir seçenektir. İridyum bujilerde ise aşınmaya dayanıklı, ince bir merkez elektrot kullanılır. Ancak iridyum buji takmak tek başına belirgin bir güç artışı sağlamaz ve mevcut bir arızayı gidermez.\"}},{\"id\":\"cuq7v0000k\",\"type\":\"paragraph\",\"data\":{\"text\":\"Seçimde öncelik malzeme değil, <b>uyumluluktur</b>. Kılavuzda belirtilen kodu esas alın. İridyum bir alternatife geçecekseniz diş ölçüsü, ısı değeri ve direnç yapısının aracınıza uygunluğunu doğrulayın. Örnek olarak <a href=\\\"/ngk-buji-cr9e\\\">NGK CR9E buji</a> ile <a href=\\\"/ngk-buji-iridyum-cr9eix\\\">NGK CR9EIX iridyum buji</a> ürünlerini, aracınız bu kodu kullanıyorsa değerlendirebilirsiniz.\"}},{\"id\":\"cuq7v0000l\",\"type\":\"image\",\"data\":{\"file\":{\"url\":\"__IMG_collage__\"},\"caption\":\"Buji ve buji anahtarı seçenekleri – Soydaş Motosiklet\",\"withBorder\":false,\"stretched\":false,\"withBackground\":false}},{\"id\":\"cuq7v0000m\",\"type\":\"header\",\"data\":{\"text\":\"Modelinize Uygun Buji Seçimi\",\"level\":2}},{\"id\":\"cuq7v0000n\",\"type\":\"paragraph\",\"data\":{\"text\":\"Aşağıdaki tabloda, ürün adında uyumlu olduğu model belirtilen bazı seçenekler yer alıyor. Sipariş öncesinde model yılınızı mutlaka karşılaştırın.\"}},{\"id\":\"cuq7v0000o\",\"type\":\"table\",\"data\":{\"withHeadings\":true,\"content\":[[\"<b>Ürün</b>\",\"<b>Ürün adında belirtilen uyum</b>\"],[\"<a href=\\\"/ngk-buji-lmar8l-9-honda-pcx-2021-2024\\\">NGK LMAR8L-9</a>\",\"Honda PCX 2021–2024\"],[\"<a href=\\\"/ngk-buji-lmar8a-9-4313-yamaha-yzf-r25-2019-2023-mt25-2019-2023-x-max-300-2018-2022-honda-nss-250-300-2018-2020\\\">NGK LMAR8A-9</a>\",\"Yamaha YZF-R25 ve MT-25 2019–2023, X-Max 300 2018–2022, Honda NSS 250/300 2018–2020\"],[\"<a href=\\\"/marshal-buji-b8-tc-9-cpr8ea-9-honda-dio-cbf-150-cb-125e-spacy-alpha-activa-s\\\">Marshal B8 TC-9 (CPR8EA-9)</a>\",\"Honda Dio, CBF 150, CB 125E, Spacy, Alpha, Activa S\"],[\"<a href=\\\"/tvs-buji-orjinal---tvs-raider-125-k6011090\\\">TVS orijinal buji</a>\",\"TVS Raider 125\"]]}},{\"id\":\"cuq7v0000p\",\"type\":\"paragraph\",\"data\":{\"text\":\"Bazı motorlarda birden fazla buji bulunur. Örneğin Bajaj Pulsar NS 200 için <a href=\\\"/bajaj-orta-buji-jl351218-orjinal-bajaj-pulsar-ns-200-rs-200\\\">orta buji</a> ve <a href=\\\"/bajaj-pulsar-ns-200-yan-buji-orjinal\\\">yan buji</a> ayrı ürünlerdir; sipariş verirken konumu karıştırmayın. Diğer ateşleme parçaları için <a href=\\\"/buji-ve-atesleme-grubu-2\\\">buji ve ateşleme grubu</a> kategorisine, marka bazlı seçenekler için <a href=\\\"/ngk\\\">NGK ürünlerine</a> göz atabilirsiniz.\"}},{\"id\":\"cuq7v0000q\",\"type\":\"header\",\"data\":{\"text\":\"Buji Değişiminde Dikkat Edilmesi Gerekenler\",\"level\":2}},{\"id\":\"cuq7v0000r\",\"type\":\"paragraph\",\"data\":{\"text\":\"Buji erişimi kolay olan araçlarda değişim kısa bir işlemdir. Deneyiminiz veya uygun aletiniz yoksa işi servise bırakın. Kendiniz yapacaksanız şu sırayı izleyin:\"}},{\"id\":\"cuq7v0000s\",\"type\":\"list\",\"data\":{\"style\":\"ordered\",\"items\":[\"Kontağı kapatın ve motorun tamamen soğumasını bekleyin.\",\"Buji başlığını kablosundan çekmeden, başlığın kendisinden tutarak çıkarın.\",\"Yuvanın çevresindeki kir ve tozu temizleyin.\",\"Uygun ölçüde buji anahtarıyla eski bujiyi sökün.\",\"Yeni bujinin kodunu ve tırnak aralığını kılavuzdaki değerle karşılaştırın.\",\"Dişleri zorlamamak için bujiyi önce elle vidalayın.\",\"Kılavuzdaki sıkma torkunu uygulayıp başlığı yerine tam oturtun.\"]}},{\"id\":\"cuq7v0000t\",\"type\":\"paragraph\",\"data\":{\"text\":\"Tırnak aralığı modele göre kontrol edilmelidir. Örneğin Yamaha'nın CZD300-A (XMAX) kullanım kılavuzunda NGK LMAR8A-9 buji için 0,8–0,9 mm değeri verilir. İnce uçlu iridyum bujilerde elektrotu zorlamamaya özellikle özen gösterin.\"}},{\"id\":\"cuq7v0000u\",\"type\":\"paragraph\",\"data\":{\"text\":\"Alet tarafında, ürün adındaki uyuma göre PCX 2021–2025 için <a href=\\\"/gear5-buji-anahtari-14mm-honda-pcx-2021-2025\\\">14 mm buji anahtarı</a>, scooter, CG ve Cub tipi motorlar için <a href=\\\"/gear5-buji-anahtari-scooter-cg-cub\\\">Gear5 buji anahtarı</a> seçeneklerine bakabilirsiniz. Başlık çatlamış veya gevşemişse onu da yenilemeyi düşünün.\"}},{\"id\":\"cuq7v0000v\",\"type\":\"header\",\"data\":{\"text\":\"Sık Sorulan Sorular\",\"level\":2}},{\"id\":\"cuq7v0000w\",\"type\":\"header\",\"data\":{\"text\":\"Buji temizlenip tekrar kullanılabilir mi?\",\"level\":3}},{\"id\":\"cuq7v0000x\",\"type\":\"paragraph\",\"data\":{\"text\":\"Elektrotu sağlam, yalnızca hafif birikintili bir buji, kılavuz izin veriyorsa temizlenip tırnak aralığı kontrol edilerek kullanılabilir. Aşınmış, hasarlı, yoğun kurumlu veya porseleni çatlak bujiyi değiştirin.\"}},{\"id\":\"cuq7v0000y\",\"type\":\"header\",\"data\":{\"text\":\"Az kullanılan motosiklette buji kontrol edilmeli mi?\",\"level\":3}},{\"id\":\"cuq7v0000z\",\"type\":\"paragraph\",\"data\":{\"text\":\"Evet. Bakım tablolarında kilometrenin yanında zamana bağlı kontroller de bulunabilir. Uzun süre bekleyen veya sık sık kısa mesafede kullanılan araçlarda kılavuzunuzdaki takvimi takip edin.\"}},{\"id\":\"cuq7v00010\",\"type\":\"header\",\"data\":{\"text\":\"Yeni buji takıldı ama motor hâlâ tekliyor, neden?\",\"level\":3}},{\"id\":\"cuq7v00011\",\"type\":\"paragraph\",\"data\":{\"text\":\"Sorun buji başlığı, ateşleme bobini, yakıt veya hava sistemi ya da elektrik tesisatından kaynaklanıyor olabilir. Yanlış kodlu buji takılmadığını doğruladıktan sonra arıza tespiti yaptırın.\"}},{\"id\":\"cuq7v00012\",\"type\":\"paragraph\",\"data\":{\"text\":\"Özetle bujiyi bakım tablosuna göre kontrol edin, belirtileri göz ardı etmeyin ve yeni parçayı modelinize uygun kodla seçin. Uygun buji konusunda emin değilseniz aracınızın marka, model ve yıl bilgisiyle <a href=\\\"/pages/iletisim\\\">bizimle iletişime geçebilirsiniz</a>.\"}}],\"version\":\"2.28.2\"}",
+  "removedLinks": []
+}
