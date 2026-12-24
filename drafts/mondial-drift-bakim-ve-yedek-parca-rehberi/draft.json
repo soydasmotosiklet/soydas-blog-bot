@@ -1,0 +1,405 @@
+{
+  "topic": "Mondial Drift Bakım ve Yedek Parça Rehberi",
+  "approved": false,
+  "qualityIssues": [],
+  "words": 976,
+  "createdAt": "2026-12-24T19:32:03.145Z",
+  "model": "claude-sonnet-5-6",
+  "title": "Mondial Drift Bakım ve Yedek Parça Rehberi",
+  "slug": "mondial-drift-bakim-ve-yedek-parca-rehberi",
+  "shortDescription": "Mondial Drift L için motor, zincir-dişli, fren, elektrik ve grenaj kontrolleri ile uyumlu yedek parça seçimine dair pratik bakım rehberi.",
+  "seoTitle": "Mondial Drift Bakım ve Yedek Parça | Soydaş Motosiklet",
+  "seoDescription": "Mondial Drift L için motor yağı, zincir-dişli, fren, elektrik ve grenaj kontrolleri, teknik özellikler ve uyumlu yedek parça seçimine dair rehber.",
+  "images": {
+    "cover": "cover.jpg",
+    "inline": "inline.jpg",
+    "collage": "collage.jpg"
+  },
+  "coverPhoto": {
+    "provider": "gemini",
+    "id": "cover",
+    "user": "Gemini",
+    "link": ""
+  },
+  "blocks": [
+    {
+      "id": "yk5on00001",
+      "type": "paragraph",
+      "data": {
+        "text": "<i>Yayın tarihi: __YAYIN__</i>"
+      }
+    },
+    {
+      "id": "yk5on00002",
+      "type": "paragraph",
+      "data": {
+        "text": "Mondial Drift L, günlük ulaşımda ve işe gidip gelirken sık kullanılan, manuel vitesli bir motosiklettir. Yoğun şehir içi kullanım; fren, zincir, elektrik ve süspansiyon parçalarını sürekli çalıştırır. Düzenli kontrol, küçük bir aşınmayı büyümeden fark etmenizi sağlar. Bu rehberde neye bakmanız gerektiğini ve parça seçerken nelere dikkat etmeniz gerektiğini bulacaksınız."
+      }
+    },
+    {
+      "id": "yk5on00003",
+      "type": "header",
+      "data": {
+        "text": "Mondial Drift L'yi Tanıyın",
+        "level": 2
+      }
+    },
+    {
+      "id": "yk5on00004",
+      "type": "paragraph",
+      "data": {
+        "text": "Doğru parça ve sarf malzemesi seçimi, motosikletinizin hangi sürüm olduğunu bilmekle başlar. Aşağıdaki değerler Mondial'in 125 Drift L için yayımladığı teknik verilere dayanır."
+      }
+    },
+    {
+      "id": "yk5on00005",
+      "type": "table",
+      "data": {
+        "withHeadings": true,
+        "content": [
+          [
+            "<b>Özellik</b>",
+            "<b>125 Drift L</b>"
+          ],
+          [
+            "Motor",
+            "Tek silindirli, 4 zamanlı, 124 cc"
+          ],
+          [
+            "Soğutma",
+            "Hava soğutmalı"
+          ],
+          [
+            "Yakıt sistemi",
+            "Enjeksiyon (EFI)"
+          ],
+          [
+            "Azami güç",
+            "9.000 d/d'de 8,0 kW"
+          ],
+          [
+            "Azami tork",
+            "7.500 d/d'de 9,0 Nm"
+          ],
+          [
+            "Şanzıman",
+            "5 ileri manuel"
+          ],
+          [
+            "Rölanti",
+            "1500±100 d/d"
+          ],
+          [
+            "Fren sistemi",
+            "Kombine fren sistemi (CBS)"
+          ],
+          [
+            "Lastik ölçüsü (ön / arka)",
+            "90/90-17 / 130/70-17"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "yk5on00006",
+      "type": "paragraph",
+      "data": {
+        "text": "Piyasada farklı yıl ve donanımda Drift modelleri bulunabilir. Sipariş vermeden önce ruhsat bilgilerinizi, şasi numaranızı ve sökeceğiniz parçayı yeni ürünle karşılaştırın. 150 cc veya farklı model adı taşıyan parçaları 125 cc motosikletinize uyar diye düşünmeyin. Modele ait ürünleri <a href=\"/drift-l\">Drift L kategorisinde</a>, markanın diğer parçalarını ise <a href=\"/mondial\">Mondial sayfasında</a> inceleyebilirsiniz."
+      }
+    },
+    {
+      "id": "yk5on00007",
+      "type": "header",
+      "data": {
+        "text": "Motor Bakımı: Yağ, Hava Filtresi ve Buji",
+        "level": 2
+      }
+    },
+    {
+      "id": "yk5on00008",
+      "type": "paragraph",
+      "data": {
+        "text": "Hava soğutmalı motorlarda yağ, yağlamanın yanında ısının dağıtılmasına da yardımcı olur. Bu nedenle yağ seviyesini düzenli kontrol edin ve değişimi ertelemeyin. Yağ miktarı, viskozite ve değişim aralığı için aracınızın kullanım kılavuzunu veya yetkili servis kaydını esas alın. Yağ seçerken etiketteki standartları anlamak için <a href=\"/blog/motosiklet-yagi-secimi-10w-40-jaso-ma-ve-mb-farki\">motosiklet yağı seçimi yazımıza</a> göz atabilir, ürünleri <a href=\"/yaglar\">motosiklet yağları</a> kategorisinde bulabilirsiniz."
+      }
+    },
+    {
+      "id": "yk5on00009",
+      "type": "list",
+      "data": {
+        "style": "unordered",
+        "items": [
+          "<b>Yağ kaçağı:</b> Motorun altında ve conta yüzeylerinde ıslaklık olup olmadığına bakın.",
+          "<b>Hava filtresi:</b> Tozlu yollarda kullanıyorsanız filtreyi daha sık kontrol edin.",
+          "<b>Buji:</b> Zor çalışma veya düzensiz ateşleme varsa bujiyi ve bağlantısını inceletin.",
+          "<b>Yakıt hattı:</b> Hortumda çatlak, sertleşme veya benzin kokusu olup olmadığını kontrol edin."
+        ]
+      }
+    },
+    {
+      "id": "yk5on0000a",
+      "type": "paragraph",
+      "data": {
+        "text": "Yakıt hattında yenileme gerekiyorsa <a href=\"/gear5-benzin-hortumu-mondial-drift-l\">Drift L benzin hortumunu</a> inceleyebilirsiniz. Egzoz sensörü veya enjeksiyonla ilgili bir arıza şüphesinde parçayı değiştirmeden önce arıza teşhisi yaptırmak, gereksiz harcamayı önler. Teşhis sonucu gerektirirse <a href=\"/gear5-oksijen-sensoru-oem-mondial-drift-l\">Drift L oksijen sensörü</a> seçeneğine bakabilirsiniz."
+      }
+    },
+    {
+      "id": "yk5on0000b",
+      "type": "image",
+      "data": {
+        "file": {
+          "url": "__IMG_collage__"
+        },
+        "caption": "Mondial Drift L için fren, aktarma, elektrik ve süspansiyon parçaları – Soydaş Motosiklet",
+        "withBorder": false,
+        "stretched": false,
+        "withBackground": false
+      }
+    },
+    {
+      "id": "yk5on0000c",
+      "type": "header",
+      "data": {
+        "text": "Zincir, Dişli ve Debriyaj Kontrolü",
+        "level": 2
+      }
+    },
+    {
+      "id": "yk5on0000d",
+      "type": "paragraph",
+      "data": {
+        "text": "Aktarma sistemi motorun gücünü arka tekerleğe iletir. Zinciri temiz ve yağlı tutun; boşluğunu kılavuzdaki değere göre ayarlatın. Çok gergin zincir rulmanları ve dişlileri zorlar, çok gevşek zincir ise ses yapabilir ve dişliden atabilir."
+      }
+    },
+    {
+      "id": "yk5on0000e",
+      "type": "paragraph",
+      "data": {
+        "text": "Dişli uçlarında sivrilme veya kancalaşma, zincirde sıkışan bakla ve sık tekrarlanan ayar ihtiyacı aşınmaya işaret eder. Zincir ve dişlilerin birlikte yenilenmesi, yeni parçanın eskisiyle uyumsuz çalışıp hızla yıpranmasını önler. Ayrıntılar için <a href=\"/blog/motosiklet-zincir-disli-seti-secimi-ve-degisim-rehberi\">zincir dişli seti rehberimizi</a> okuyabilirsiniz."
+      }
+    },
+    {
+      "id": "yk5on0000f",
+      "type": "paragraph",
+      "data": {
+        "text": "Arka dişlide <a href=\"/gear5-arka-disli-42t-oem-mondial-drift-l\">42 diş</a> ve <a href=\"/gear5-arka-disli-45t-oem-mondial-drift-l\">45 diş</a> seçenekleri bulunur. Seçimden önce mevcut dişlinizin diş sayısını sayın. Farklı diş sayısı devir ve hızlanma karakterini değiştirir. Dişli bağlantı tarafında hasar varsa <a href=\"/arka-disli-tamburu-mondial-drift-l\">arka dişli tamburunu</a> da kontrol edin. Zincir seçenekleri için <a href=\"/zincir-ve-zincir-disli-setler\">zincir ve dişli setleri</a> kategorisine bakabilirsiniz."
+      }
+    },
+    {
+      "id": "yk5oo0000g",
+      "type": "paragraph",
+      "data": {
+        "text": "Debriyaj kolunda sertleşme, takılma veya vites geçişinde zorlanma hissediyorsanız teli ve kol boşluğunu kontrol ettirin. Liflenmiş ya da kılıfı zarar görmüş teli bekletmeden yenileyin."
+      }
+    },
+    {
+      "id": "yk5oo0000h",
+      "type": "image",
+      "data": {
+        "file": {
+          "url": "__IMG_inline__"
+        },
+        "caption": "Zincir boşluğu ve arka dişli düzenli olarak kontrol edilmelidir.",
+        "withBorder": false,
+        "stretched": false,
+        "withBackground": false
+      }
+    },
+    {
+      "id": "yk5oo0000i",
+      "type": "header",
+      "data": {
+        "text": "Frenler, Lastikler ve Süspansiyon",
+        "level": 2
+      }
+    },
+    {
+      "id": "yk5oo0000j",
+      "type": "paragraph",
+      "data": {
+        "text": "Fren balatası kalınlığını, disk yüzeyini ve hidrolik seviyesini düzenli olarak inceleyin. Metal sesi, titreşim, süngerimsi kol veya pedal hissi ve uzayan duruş mesafesi ihmal edilmemelidir. CBS'li sistemde fren hidroliği işlemlerini ve hava alma uygulamasını yetkin bir serviste yaptırın."
+      }
+    },
+    {
+      "id": "yk5oo0000k",
+      "type": "list",
+      "data": {
+        "style": "unordered",
+        "items": [
+          "Ön fren için <a href=\"/swan-on-disk-balata-mondial-drift-l\">Drift L ön disk balata</a>",
+          "Arka diskte aşınma veya eğrilik için <a href=\"/monero-arka-fren-diski-mondial-drift-l\">arka fren diski</a>",
+          "Hasarlı veya eğilmiş pedal için <a href=\"/gear5-arka-fren-pedali-mondial-drift-l\">arka fren pedalı</a>",
+          "Arka süspansiyon yenilemesi için <a href=\"/monero-arka-amortisor-takimi-mondial-drift-l\">arka amortisör takımı</a>"
+        ]
+      }
+    },
+    {
+      "id": "yk5oo0000l",
+      "type": "paragraph",
+      "data": {
+        "text": "Lastiklerde diş derinliği, çatlak, kesik ve düzensiz aşınma kontrolü yapın. Basıncı lastikler soğukken ölçün ve aracınızın etiketindeki veya kılavuzundaki değeri uygulayın. Mondial'in model bilgilerine göre arka süspansiyon 5 kademeli ayarlanabilir. Yük veya yolcu durumunuz değiştiğinde iki tarafı aynı kademeye getirmeye özen gösterin. Önde yağ sızıntısı ya da yanal boşluk fark ederseniz amortisörleri inceletin."
+      }
+    },
+    {
+      "id": "yk5oo0000m",
+      "type": "header",
+      "data": {
+        "text": "Elektrik Sistemi ve Kışlık Kontroller",
+        "level": 2
+      }
+    },
+    {
+      "id": "yk5oo0000n",
+      "type": "paragraph",
+      "data": {
+        "text": "Marşın zayıflaması, farların dalgalanması veya akünün sık boşalması tek başına akü arızası anlamına gelmez. Stator, konjektör, kablo ve soketler de ölçülmelidir. Konjektör ve stator arızası yazımız belirtileri ayırt etmenize yardımcı olur. Ölçüm sonucunda değişim gerekirse <a href=\"/monero-stator-mondial-drift-l\">Drift L stator</a> ve <a href=\"/monero-konjektor-mondial-drift-l\">Drift L konjektör</a> ürünlerine bakabilirsiniz."
+      }
+    },
+    {
+      "id": "yk5oo0000o",
+      "type": "paragraph",
+      "data": {
+        "text": "Soğuk ve yağışlı aylarda soketlerde oksitlenme, far, stop ve sinyallerin çalışması ile kontağın düzgün dönmesi ayrıca kontrol edilmelidir. Motosikleti uzun süre kullanmayacaksanız akü bakımını planlayın ve aracı kuru bir yerde koruyun."
+      }
+    },
+    {
+      "id": "yk5oo0000p",
+      "type": "header",
+      "data": {
+        "text": "Grenaj ve Gövde Parçalarında Seçim",
+        "level": 2
+      }
+    },
+    {
+      "id": "yk5oo0000q",
+      "type": "paragraph",
+      "data": {
+        "text": "Devrilme veya küçük çarpmalardan sonra yalnızca görünen çiziğe değil, kırık tırnaklara, eksik vidalara ve titreşen kapaklara da bakın. Gevşek bir parça sürüşte ses yapar ve çevresindeki bağlantıları zorlayabilir. Sipariş verirken renk ile parçanın konumunu birlikte kontrol edin. Örneğin <a href=\"/benzin-depo-grenaj-takimi-siyah-mondial-drift-l\">siyah depo grenaj takımı</a> ile <a href=\"/arka-grenaj-takimi-siyah-mondial-drift-l\">siyah arka grenaj takımı</a> farklı bölgeler içindir. Rüzgâr ve görüş tarafında hasar varsa <a href=\"/monero-siperlik-cami-mondial-drift-l\">siperlik camını</a> da değerlendirebilirsiniz."
+      }
+    },
+    {
+      "id": "yk5oo0000r",
+      "type": "header",
+      "data": {
+        "text": "Pratik Kontrol Planı",
+        "level": 2
+      }
+    },
+    {
+      "id": "yk5oo0000s",
+      "type": "table",
+      "data": {
+        "withHeadings": true,
+        "content": [
+          [
+            "<b>Ne zaman?</b>",
+            "<b>Kontrol edilecekler</b>",
+            "<b>Uyarı işareti</b>"
+          ],
+          [
+            "Sürüşten önce",
+            "Fren, lastik, aydınlatma, sinyal",
+            "Yumuşak fren, sönen lamba"
+          ],
+          [
+            "Düzenli aralıklarla",
+            "Yağ seviyesi, zincir, hortumlar",
+            "Kaçak, ses, çatlak"
+          ],
+          [
+            "Kılavuzdaki bakım zamanında",
+            "Yağ, filtre, buji, ayarlar",
+            "Zor çalışma, düzensiz rölanti"
+          ],
+          [
+            "Uzun yol öncesi",
+            "Balata, dişli, süspansiyon, bağlantılar",
+            "Titreşim, aşınma, boşluk"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "yk5oo0000t",
+      "type": "paragraph",
+      "data": {
+        "text": "Bakım yaptırdığınızda tarih, kilometre ve değişen parçaları not edin. Bu kayıt bir sonraki bakımı planlamayı ve tekrarlayan arızaları fark etmeyi kolaylaştırır. İşleme başlarken şu sırayı izleyebilirsiniz:"
+      }
+    },
+    {
+      "id": "yk5oo0000u",
+      "type": "list",
+      "data": {
+        "style": "ordered",
+        "items": [
+          "Belirtiyi ve ne zaman ortaya çıktığını not edin.",
+          "Sorunlu bölgeyi kontrol ettirip arızayı doğrulayın.",
+          "Parça adındaki modeli, konumu ve rengi karşılaştırın.",
+          "Montajdan sonra güvenli bir alanda fren, aydınlatma ve kumandaları test edin."
+        ]
+      }
+    },
+    {
+      "id": "yk5oo0000v",
+      "type": "header",
+      "data": {
+        "text": "Sık Sorulan Sorular",
+        "level": 2
+      }
+    },
+    {
+      "id": "yk5oo0000w",
+      "type": "header",
+      "data": {
+        "text": "Mondial Drift L'nin yağı ne zaman değiştirilmeli?",
+        "level": 3
+      }
+    },
+    {
+      "id": "yk5oo0000x",
+      "type": "paragraph",
+      "data": {
+        "text": "Kesin aralık için aracınızın kullanım kılavuzuna ve servis kaydına bakın. Kısa mesafeli, yoğun trafikli veya tozlu kullanımda yağ seviyesini ve durumunu daha sık kontrol etmek faydalıdır."
+      }
+    },
+    {
+      "id": "yk5oo0000y",
+      "type": "header",
+      "data": {
+        "text": "150 cc için satılan parça 125 Drift L'ye takılır mı?",
+        "level": 3
+      }
+    },
+    {
+      "id": "yk5oo0000z",
+      "type": "paragraph",
+      "data": {
+        "text": "Yalnızca ad benzerliğine güvenmeyin. Özellikle silindir, şanzıman ve dişli gibi parçalarda ürün adındaki model ve hacim bilgisini kontrol edin; emin değilseniz sipariş öncesinde danışın."
+      }
+    },
+    {
+      "id": "yk5oo00010",
+      "type": "header",
+      "data": {
+        "text": "Akü sürekli bitiyorsa önce ne yapılmalı?",
+        "level": 3
+      }
+    },
+    {
+      "id": "yk5oo00011",
+      "type": "paragraph",
+      "data": {
+        "text": "Akünün durumu ve şarj sistemi ölçülmeli, soketler ile kablolar incelenmelidir. Ölçüm yapmadan stator veya konjektör değiştirmek sorunu çözmeyebilir."
+      }
+    },
+    {
+      "id": "yk5oo00012",
+      "type": "paragraph",
+      "data": {
+        "text": "Mondial Drift L'nizi düzenli kontrol etmek, ihtiyacınız olan parçayı zamanında ve doğru seçmenize yardımcı olur. Uyumluluk veya ürün seçimiyle ilgili sorularınız için <a href=\"/pages/iletisim\">Soydaş Motosiklet ile iletişime geçebilirsiniz</a>."
+      }
+    }
+  ],
+  "contentHtml": "<html lang=\"en\">\n          <style>.ikas-editor-v1>table,td,th{border:1px solid #e8e8eb;border-collapse:collapse;font-size:14px}.ikas-editor-v1>th,td{padding:6px 12px}.ikas-editor-v1 ul,.ikas-editor-v1 ol{padding-left:20px}.ikas-editor-v1 ul li{list-style-type:disc;margin:8px 0 8px 16px}.ikas-editor-v1 ol li{list-style-type:decimal;margin:8px 0 8px 16px}.ikas-editor-v1 li{margin:8px 0 8px 16px}.ikas-editor-v1 code{display:block;white-space:pre-wrap}.ikas-editor-v1 blockquote{margin-inline-start:0;border-left:3px solid rgb(41 41 41);padding-left:23px}.ikas-editor-v1 figure{margin-inline:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:0;width:100%}.ikas-editor-v1 img{max-width:800px;object-fit:cover;object-position:center}.ikas-editor-v1 img.img-bg{padding:1.5em!important;background:#cdd1e0!important}.ikas-editor-v1 img.img-fullwidth{width:100%!important;max-width:100%!important;margin:0 auto!important}.ikas-editor-v1 figcaption{text-align:center;padding-top:6px;word-break:break-word;font-size:12px;background:0 0;z-index:{};}.ikas-editor-v1 .embed-youtube{width:100%;height:400px}.ikas-editor-v1 a{color:#0070f3;text-decoration:underline;cursor:pointer}.ikas-editor-v1 a:hover{opacity:.8}.products-container{display:flex;flex-direction:column;gap:10px}.product-block-container{margin:0 auto;cursor:pointer;flex:1;display:flex;gap:20px;padding:10px 0}.product-image{width:120px;height:120px;object-fit:cover;border-radius:4px;flex-shrink:0}.product-name{font-size:15px;font-weight:500;width:100%;margin:0 0 4px}.product-brand{font-size:13px;font-weight:400;color:#adb5bd;margin:0 0 4px}.product-discount-price,.product-price{width:fit-content;font-size:16px;font-weight:500;color:#000}.product-price{margin:6px 0 0}.product-discount-price{margin:6px 8px 0 0;text-decoration:line-through}.ikas-editor-v1 table b{font-weight:bold}.ikas-editor-v1 table i{font-style:italic}</style>\n          <div class=\"ikas-editor-v1\">\n          <p class=\"editor-paragraph\"> <i>Yayın tarihi: __YAYIN__</i> </p><p class=\"editor-paragraph\"> Mondial Drift L, günlük ulaşımda ve işe gidip gelirken sık kullanılan, manuel vitesli bir motosiklettir. Yoğun şehir içi kullanım; fren, zincir, elektrik ve süspansiyon parçalarını sürekli çalıştırır. Düzenli kontrol, küçük bir aşınmayı büyümeden fark etmenizi sağlar. Bu rehberde neye bakmanız gerektiğini ve parça seçerken nelere dikkat etmeniz gerektiğini bulacaksınız. </p><h2>Mondial Drift L'yi Tanıyın</h2><p class=\"editor-paragraph\"> Doğru parça ve sarf malzemesi seçimi, motosikletinizin hangi sürüm olduğunu bilmekle başlar. Aşağıdaki değerler Mondial'in 125 Drift L için yayımladığı teknik verilere dayanır. </p><table><tbody><tr><td><b>Özellik</b></td><td><b>125 Drift L</b></td></tr><tr><td>Motor</td><td>Tek silindirli, 4 zamanlı, 124 cc</td></tr><tr><td>Soğutma</td><td>Hava soğutmalı</td></tr><tr><td>Yakıt sistemi</td><td>Enjeksiyon (EFI)</td></tr><tr><td>Azami güç</td><td>9.000 d/d'de 8,0 kW</td></tr><tr><td>Azami tork</td><td>7.500 d/d'de 9,0 Nm</td></tr><tr><td>Şanzıman</td><td>5 ileri manuel</td></tr><tr><td>Rölanti</td><td>1500±100 d/d</td></tr><tr><td>Fren sistemi</td><td>Kombine fren sistemi (CBS)</td></tr><tr><td>Lastik ölçüsü (ön / arka)</td><td>90/90-17 / 130/70-17</td></tr></tbody></table><p class=\"editor-paragraph\"> Piyasada farklı yıl ve donanımda Drift modelleri bulunabilir. Sipariş vermeden önce ruhsat bilgilerinizi, şasi numaranızı ve sökeceğiniz parçayı yeni ürünle karşılaştırın. 150 cc veya farklı model adı taşıyan parçaları 125 cc motosikletinize uyar diye düşünmeyin. Modele ait ürünleri <a href=\"/drift-l\">Drift L kategorisinde</a>, markanın diğer parçalarını ise <a href=\"/mondial\">Mondial sayfasında</a> inceleyebilirsiniz. </p><h2>Motor Bakımı: Yağ, Hava Filtresi ve Buji</h2><p class=\"editor-paragraph\"> Hava soğutmalı motorlarda yağ, yağlamanın yanında ısının dağıtılmasına da yardımcı olur. Bu nedenle yağ seviyesini düzenli kontrol edin ve değişimi ertelemeyin. Yağ miktarı, viskozite ve değişim aralığı için aracınızın kullanım kılavuzunu veya yetkili servis kaydını esas alın. Yağ seçerken etiketteki standartları anlamak için <a href=\"/blog/motosiklet-yagi-secimi-10w-40-jaso-ma-ve-mb-farki\">motosiklet yağı seçimi yazımıza</a> göz atabilir, ürünleri <a href=\"/yaglar\">motosiklet yağları</a> kategorisinde bulabilirsiniz. </p><ul><li><b>Yağ kaçağı:</b> Motorun altında ve conta yüzeylerinde ıslaklık olup olmadığına bakın.</li><li><b>Hava filtresi:</b> Tozlu yollarda kullanıyorsanız filtreyi daha sık kontrol edin.</li><li><b>Buji:</b> Zor çalışma veya düzensiz ateşleme varsa bujiyi ve bağlantısını inceletin.</li><li><b>Yakıt hattı:</b> Hortumda çatlak, sertleşme veya benzin kokusu olup olmadığını kontrol edin.</li></ul><p class=\"editor-paragraph\"> Yakıt hattında yenileme gerekiyorsa <a href=\"/gear5-benzin-hortumu-mondial-drift-l\">Drift L benzin hortumunu</a> inceleyebilirsiniz. Egzoz sensörü veya enjeksiyonla ilgili bir arıza şüphesinde parçayı değiştirmeden önce arıza teşhisi yaptırmak, gereksiz harcamayı önler. Teşhis sonucu gerektirirse <a href=\"/gear5-oksijen-sensoru-oem-mondial-drift-l\">Drift L oksijen sensörü</a> seçeneğine bakabilirsiniz. </p><figure class=\"editor-fig-img\"><img class=\"editor-img   \" src=\"__IMG_collage__\" alt=\"Mondial Drift L için fren, aktarma, elektrik ve süspansiyon parçaları – Soydaş Motosiklet\" width=\"1080\" height=\"360\" style=\"max-width: 100%; aspect-ratio: 1080 / 360;\"><figcaption class=\"editor-fig-cap\">Mondial Drift L için fren, aktarma, elektrik ve süspansiyon parçaları – Soydaş Motosiklet</figcaption></figure><h2>Zincir, Dişli ve Debriyaj Kontrolü</h2><p class=\"editor-paragraph\"> Aktarma sistemi motorun gücünü arka tekerleğe iletir. Zinciri temiz ve yağlı tutun; boşluğunu kılavuzdaki değere göre ayarlatın. Çok gergin zincir rulmanları ve dişlileri zorlar, çok gevşek zincir ise ses yapabilir ve dişliden atabilir. </p><p class=\"editor-paragraph\"> Dişli uçlarında sivrilme veya kancalaşma, zincirde sıkışan bakla ve sık tekrarlanan ayar ihtiyacı aşınmaya işaret eder. Zincir ve dişlilerin birlikte yenilenmesi, yeni parçanın eskisiyle uyumsuz çalışıp hızla yıpranmasını önler. Ayrıntılar için <a href=\"/blog/motosiklet-zincir-disli-seti-secimi-ve-degisim-rehberi\">zincir dişli seti rehberimizi</a> okuyabilirsiniz. </p><p class=\"editor-paragraph\"> Arka dişlide <a href=\"/gear5-arka-disli-42t-oem-mondial-drift-l\">42 diş</a> ve <a href=\"/gear5-arka-disli-45t-oem-mondial-drift-l\">45 diş</a> seçenekleri bulunur. Seçimden önce mevcut dişlinizin diş sayısını sayın. Farklı diş sayısı devir ve hızlanma karakterini değiştirir. Dişli bağlantı tarafında hasar varsa <a href=\"/arka-disli-tamburu-mondial-drift-l\">arka dişli tamburunu</a> da kontrol edin. Zincir seçenekleri için <a href=\"/zincir-ve-zincir-disli-setler\">zincir ve dişli setleri</a> kategorisine bakabilirsiniz. </p><p class=\"editor-paragraph\"> Debriyaj kolunda sertleşme, takılma veya vites geçişinde zorlanma hissediyorsanız teli ve kol boşluğunu kontrol ettirin. Liflenmiş ya da kılıfı zarar görmüş teli bekletmeden yenileyin. </p><figure class=\"editor-fig-img\"><img class=\"editor-img   \" src=\"__IMG_inline__\" alt=\"Zincir boşluğu ve arka dişli düzenli olarak kontrol edilmelidir.\" width=\"1080\" height=\"675\" style=\"max-width: 100%; aspect-ratio: 1080 / 675;\"><figcaption class=\"editor-fig-cap\">Zincir boşluğu ve arka dişli düzenli olarak kontrol edilmelidir.</figcaption></figure><h2>Frenler, Lastikler ve Süspansiyon</h2><p class=\"editor-paragraph\"> Fren balatası kalınlığını, disk yüzeyini ve hidrolik seviyesini düzenli olarak inceleyin. Metal sesi, titreşim, süngerimsi kol veya pedal hissi ve uzayan duruş mesafesi ihmal edilmemelidir. CBS'li sistemde fren hidroliği işlemlerini ve hava alma uygulamasını yetkin bir serviste yaptırın. </p><ul><li>Ön fren için <a href=\"/swan-on-disk-balata-mondial-drift-l\">Drift L ön disk balata</a></li><li>Arka diskte aşınma veya eğrilik için <a href=\"/monero-arka-fren-diski-mondial-drift-l\">arka fren diski</a></li><li>Hasarlı veya eğilmiş pedal için <a href=\"/gear5-arka-fren-pedali-mondial-drift-l\">arka fren pedalı</a></li><li>Arka süspansiyon yenilemesi için <a href=\"/monero-arka-amortisor-takimi-mondial-drift-l\">arka amortisör takımı</a></li></ul><p class=\"editor-paragraph\"> Lastiklerde diş derinliği, çatlak, kesik ve düzensiz aşınma kontrolü yapın. Basıncı lastikler soğukken ölçün ve aracınızın etiketindeki veya kılavuzundaki değeri uygulayın. Mondial'in model bilgilerine göre arka süspansiyon 5 kademeli ayarlanabilir. Yük veya yolcu durumunuz değiştiğinde iki tarafı aynı kademeye getirmeye özen gösterin. Önde yağ sızıntısı ya da yanal boşluk fark ederseniz amortisörleri inceletin. </p><h2>Elektrik Sistemi ve Kışlık Kontroller</h2><p class=\"editor-paragraph\"> Marşın zayıflaması, farların dalgalanması veya akünün sık boşalması tek başına akü arızası anlamına gelmez. Stator, konjektör, kablo ve soketler de ölçülmelidir. Konjektör ve stator arızası yazımız belirtileri ayırt etmenize yardımcı olur. Ölçüm sonucunda değişim gerekirse <a href=\"/monero-stator-mondial-drift-l\">Drift L stator</a> ve <a href=\"/monero-konjektor-mondial-drift-l\">Drift L konjektör</a> ürünlerine bakabilirsiniz. </p><p class=\"editor-paragraph\"> Soğuk ve yağışlı aylarda soketlerde oksitlenme, far, stop ve sinyallerin çalışması ile kontağın düzgün dönmesi ayrıca kontrol edilmelidir. Motosikleti uzun süre kullanmayacaksanız akü bakımını planlayın ve aracı kuru bir yerde koruyun. </p><h2>Grenaj ve Gövde Parçalarında Seçim</h2><p class=\"editor-paragraph\"> Devrilme veya küçük çarpmalardan sonra yalnızca görünen çiziğe değil, kırık tırnaklara, eksik vidalara ve titreşen kapaklara da bakın. Gevşek bir parça sürüşte ses yapar ve çevresindeki bağlantıları zorlayabilir. Sipariş verirken renk ile parçanın konumunu birlikte kontrol edin. Örneğin <a href=\"/benzin-depo-grenaj-takimi-siyah-mondial-drift-l\">siyah depo grenaj takımı</a> ile <a href=\"/arka-grenaj-takimi-siyah-mondial-drift-l\">siyah arka grenaj takımı</a> farklı bölgeler içindir. Rüzgâr ve görüş tarafında hasar varsa <a href=\"/monero-siperlik-cami-mondial-drift-l\">siperlik camını</a> da değerlendirebilirsiniz. </p><h2>Pratik Kontrol Planı</h2><table><tbody><tr><td><b>Ne zaman?</b></td><td><b>Kontrol edilecekler</b></td><td><b>Uyarı işareti</b></td></tr><tr><td>Sürüşten önce</td><td>Fren, lastik, aydınlatma, sinyal</td><td>Yumuşak fren, sönen lamba</td></tr><tr><td>Düzenli aralıklarla</td><td>Yağ seviyesi, zincir, hortumlar</td><td>Kaçak, ses, çatlak</td></tr><tr><td>Kılavuzdaki bakım zamanında</td><td>Yağ, filtre, buji, ayarlar</td><td>Zor çalışma, düzensiz rölanti</td></tr><tr><td>Uzun yol öncesi</td><td>Balata, dişli, süspansiyon, bağlantılar</td><td>Titreşim, aşınma, boşluk</td></tr></tbody></table><p class=\"editor-paragraph\"> Bakım yaptırdığınızda tarih, kilometre ve değişen parçaları not edin. Bu kayıt bir sonraki bakımı planlamayı ve tekrarlayan arızaları fark etmeyi kolaylaştırır. İşleme başlarken şu sırayı izleyebilirsiniz: </p><ol><li>Belirtiyi ve ne zaman ortaya çıktığını not edin.</li><li>Sorunlu bölgeyi kontrol ettirip arızayı doğrulayın.</li><li>Parça adındaki modeli, konumu ve rengi karşılaştırın.</li><li>Montajdan sonra güvenli bir alanda fren, aydınlatma ve kumandaları test edin.</li></ol><h2>Sık Sorulan Sorular</h2><h3>Mondial Drift L'nin yağı ne zaman değiştirilmeli?</h3><p class=\"editor-paragraph\"> Kesin aralık için aracınızın kullanım kılavuzuna ve servis kaydına bakın. Kısa mesafeli, yoğun trafikli veya tozlu kullanımda yağ seviyesini ve durumunu daha sık kontrol etmek faydalıdır. </p><h3>150 cc için satılan parça 125 Drift L'ye takılır mı?</h3><p class=\"editor-paragraph\"> Yalnızca ad benzerliğine güvenmeyin. Özellikle silindir, şanzıman ve dişli gibi parçalarda ürün adındaki model ve hacim bilgisini kontrol edin; emin değilseniz sipariş öncesinde danışın. </p><h3>Akü sürekli bitiyorsa önce ne yapılmalı?</h3><p class=\"editor-paragraph\"> Akünün durumu ve şarj sistemi ölçülmeli, soketler ile kablolar incelenmelidir. Ölçüm yapmadan stator veya konjektör değiştirmek sorunu çözmeyebilir. </p><p class=\"editor-paragraph\"> Mondial Drift L'nizi düzenli kontrol etmek, ihtiyacınız olan parçayı zamanında ve doğru seçmenize yardımcı olur. Uyumluluk veya ürün seçimiyle ilgili sorularınız için <a href=\"/pages/iletisim\">Soydaş Motosiklet ile iletişime geçebilirsiniz</a>. </p>\n          </div>\n          </html>\n  ",
+  "contentData": "{\"time\":1798140723146,\"blocks\":[{\"id\":\"yk5on00001\",\"type\":\"paragraph\",\"data\":{\"text\":\"<i>Yayın tarihi: __YAYIN__</i>\"}},{\"id\":\"yk5on00002\",\"type\":\"paragraph\",\"data\":{\"text\":\"Mondial Drift L, günlük ulaşımda ve işe gidip gelirken sık kullanılan, manuel vitesli bir motosiklettir. Yoğun şehir içi kullanım; fren, zincir, elektrik ve süspansiyon parçalarını sürekli çalıştırır. Düzenli kontrol, küçük bir aşınmayı büyümeden fark etmenizi sağlar. Bu rehberde neye bakmanız gerektiğini ve parça seçerken nelere dikkat etmeniz gerektiğini bulacaksınız.\"}},{\"id\":\"yk5on00003\",\"type\":\"header\",\"data\":{\"text\":\"Mondial Drift L'yi Tanıyın\",\"level\":2}},{\"id\":\"yk5on00004\",\"type\":\"paragraph\",\"data\":{\"text\":\"Doğru parça ve sarf malzemesi seçimi, motosikletinizin hangi sürüm olduğunu bilmekle başlar. Aşağıdaki değerler Mondial'in 125 Drift L için yayımladığı teknik verilere dayanır.\"}},{\"id\":\"yk5on00005\",\"type\":\"table\",\"data\":{\"withHeadings\":true,\"content\":[[\"<b>Özellik</b>\",\"<b>125 Drift L</b>\"],[\"Motor\",\"Tek silindirli, 4 zamanlı, 124 cc\"],[\"Soğutma\",\"Hava soğutmalı\"],[\"Yakıt sistemi\",\"Enjeksiyon (EFI)\"],[\"Azami güç\",\"9.000 d/d'de 8,0 kW\"],[\"Azami tork\",\"7.500 d/d'de 9,0 Nm\"],[\"Şanzıman\",\"5 ileri manuel\"],[\"Rölanti\",\"1500±100 d/d\"],[\"Fren sistemi\",\"Kombine fren sistemi (CBS)\"],[\"Lastik ölçüsü (ön / arka)\",\"90/90-17 / 130/70-17\"]]}},{\"id\":\"yk5on00006\",\"type\":\"paragraph\",\"data\":{\"text\":\"Piyasada farklı yıl ve donanımda Drift modelleri bulunabilir. Sipariş vermeden önce ruhsat bilgilerinizi, şasi numaranızı ve sökeceğiniz parçayı yeni ürünle karşılaştırın. 150 cc veya farklı model adı taşıyan parçaları 125 cc motosikletinize uyar diye düşünmeyin. Modele ait ürünleri <a href=\\\"/drift-l\\\">Drift L kategorisinde</a>, markanın diğer parçalarını ise <a href=\\\"/mondial\\\">Mondial sayfasında</a> inceleyebilirsiniz.\"}},{\"id\":\"yk5on00007\",\"type\":\"header\",\"data\":{\"text\":\"Motor Bakımı: Yağ, Hava Filtresi ve Buji\",\"level\":2}},{\"id\":\"yk5on00008\",\"type\":\"paragraph\",\"data\":{\"text\":\"Hava soğutmalı motorlarda yağ, yağlamanın yanında ısının dağıtılmasına da yardımcı olur. Bu nedenle yağ seviyesini düzenli kontrol edin ve değişimi ertelemeyin. Yağ miktarı, viskozite ve değişim aralığı için aracınızın kullanım kılavuzunu veya yetkili servis kaydını esas alın. Yağ seçerken etiketteki standartları anlamak için <a href=\\\"/blog/motosiklet-yagi-secimi-10w-40-jaso-ma-ve-mb-farki\\\">motosiklet yağı seçimi yazımıza</a> göz atabilir, ürünleri <a href=\\\"/yaglar\\\">motosiklet yağları</a> kategorisinde bulabilirsiniz.\"}},{\"id\":\"yk5on00009\",\"type\":\"list\",\"data\":{\"style\":\"unordered\",\"items\":[\"<b>Yağ kaçağı:</b> Motorun altında ve conta yüzeylerinde ıslaklık olup olmadığına bakın.\",\"<b>Hava filtresi:</b> Tozlu yollarda kullanıyorsanız filtreyi daha sık kontrol edin.\",\"<b>Buji:</b> Zor çalışma veya düzensiz ateşleme varsa bujiyi ve bağlantısını inceletin.\",\"<b>Yakıt hattı:</b> Hortumda çatlak, sertleşme veya benzin kokusu olup olmadığını kontrol edin.\"]}},{\"id\":\"yk5on0000a\",\"type\":\"paragraph\",\"data\":{\"text\":\"Yakıt hattında yenileme gerekiyorsa <a href=\\\"/gear5-benzin-hortumu-mondial-drift-l\\\">Drift L benzin hortumunu</a> inceleyebilirsiniz. Egzoz sensörü veya enjeksiyonla ilgili bir arıza şüphesinde parçayı değiştirmeden önce arıza teşhisi yaptırmak, gereksiz harcamayı önler. Teşhis sonucu gerektirirse <a href=\\\"/gear5-oksijen-sensoru-oem-mondial-drift-l\\\">Drift L oksijen sensörü</a> seçeneğine bakabilirsiniz.\"}},{\"id\":\"yk5on0000b\",\"type\":\"image\",\"data\":{\"file\":{\"url\":\"__IMG_collage__\"},\"caption\":\"Mondial Drift L için fren, aktarma, elektrik ve süspansiyon parçaları – Soydaş Motosiklet\",\"withBorder\":false,\"stretched\":false,\"withBackground\":false}},{\"id\":\"yk5on0000c\",\"type\":\"header\",\"data\":{\"text\":\"Zincir, Dişli ve Debriyaj Kontrolü\",\"level\":2}},{\"id\":\"yk5on0000d\",\"type\":\"paragraph\",\"data\":{\"text\":\"Aktarma sistemi motorun gücünü arka tekerleğe iletir. Zinciri temiz ve yağlı tutun; boşluğunu kılavuzdaki değere göre ayarlatın. Çok gergin zincir rulmanları ve dişlileri zorlar, çok gevşek zincir ise ses yapabilir ve dişliden atabilir.\"}},{\"id\":\"yk5on0000e\",\"type\":\"paragraph\",\"data\":{\"text\":\"Dişli uçlarında sivrilme veya kancalaşma, zincirde sıkışan bakla ve sık tekrarlanan ayar ihtiyacı aşınmaya işaret eder. Zincir ve dişlilerin birlikte yenilenmesi, yeni parçanın eskisiyle uyumsuz çalışıp hızla yıpranmasını önler. Ayrıntılar için <a href=\\\"/blog/motosiklet-zincir-disli-seti-secimi-ve-degisim-rehberi\\\">zincir dişli seti rehberimizi</a> okuyabilirsiniz.\"}},{\"id\":\"yk5on0000f\",\"type\":\"paragraph\",\"data\":{\"text\":\"Arka dişlide <a href=\\\"/gear5-arka-disli-42t-oem-mondial-drift-l\\\">42 diş</a> ve <a href=\\\"/gear5-arka-disli-45t-oem-mondial-drift-l\\\">45 diş</a> seçenekleri bulunur. Seçimden önce mevcut dişlinizin diş sayısını sayın. Farklı diş sayısı devir ve hızlanma karakterini değiştirir. Dişli bağlantı tarafında hasar varsa <a href=\\\"/arka-disli-tamburu-mondial-drift-l\\\">arka dişli tamburunu</a> da kontrol edin. Zincir seçenekleri için <a href=\\\"/zincir-ve-zincir-disli-setler\\\">zincir ve dişli setleri</a> kategorisine bakabilirsiniz.\"}},{\"id\":\"yk5oo0000g\",\"type\":\"paragraph\",\"data\":{\"text\":\"Debriyaj kolunda sertleşme, takılma veya vites geçişinde zorlanma hissediyorsanız teli ve kol boşluğunu kontrol ettirin. Liflenmiş ya da kılıfı zarar görmüş teli bekletmeden yenileyin.\"}},{\"id\":\"yk5oo0000h\",\"type\":\"image\",\"data\":{\"file\":{\"url\":\"__IMG_inline__\"},\"caption\":\"Zincir boşluğu ve arka dişli düzenli olarak kontrol edilmelidir.\",\"withBorder\":false,\"stretched\":false,\"withBackground\":false}},{\"id\":\"yk5oo0000i\",\"type\":\"header\",\"data\":{\"text\":\"Frenler, Lastikler ve Süspansiyon\",\"level\":2}},{\"id\":\"yk5oo0000j\",\"type\":\"paragraph\",\"data\":{\"text\":\"Fren balatası kalınlığını, disk yüzeyini ve hidrolik seviyesini düzenli olarak inceleyin. Metal sesi, titreşim, süngerimsi kol veya pedal hissi ve uzayan duruş mesafesi ihmal edilmemelidir. CBS'li sistemde fren hidroliği işlemlerini ve hava alma uygulamasını yetkin bir serviste yaptırın.\"}},{\"id\":\"yk5oo0000k\",\"type\":\"list\",\"data\":{\"style\":\"unordered\",\"items\":[\"Ön fren için <a href=\\\"/swan-on-disk-balata-mondial-drift-l\\\">Drift L ön disk balata</a>\",\"Arka diskte aşınma veya eğrilik için <a href=\\\"/monero-arka-fren-diski-mondial-drift-l\\\">arka fren diski</a>\",\"Hasarlı veya eğilmiş pedal için <a href=\\\"/gear5-arka-fren-pedali-mondial-drift-l\\\">arka fren pedalı</a>\",\"Arka süspansiyon yenilemesi için <a href=\\\"/monero-arka-amortisor-takimi-mondial-drift-l\\\">arka amortisör takımı</a>\"]}},{\"id\":\"yk5oo0000l\",\"type\":\"paragraph\",\"data\":{\"text\":\"Lastiklerde diş derinliği, çatlak, kesik ve düzensiz aşınma kontrolü yapın. Basıncı lastikler soğukken ölçün ve aracınızın etiketindeki veya kılavuzundaki değeri uygulayın. Mondial'in model bilgilerine göre arka süspansiyon 5 kademeli ayarlanabilir. Yük veya yolcu durumunuz değiştiğinde iki tarafı aynı kademeye getirmeye özen gösterin. Önde yağ sızıntısı ya da yanal boşluk fark ederseniz amortisörleri inceletin.\"}},{\"id\":\"yk5oo0000m\",\"type\":\"header\",\"data\":{\"text\":\"Elektrik Sistemi ve Kışlık Kontroller\",\"level\":2}},{\"id\":\"yk5oo0000n\",\"type\":\"paragraph\",\"data\":{\"text\":\"Marşın zayıflaması, farların dalgalanması veya akünün sık boşalması tek başına akü arızası anlamına gelmez. Stator, konjektör, kablo ve soketler de ölçülmelidir. Konjektör ve stator arızası yazımız belirtileri ayırt etmenize yardımcı olur. Ölçüm sonucunda değişim gerekirse <a href=\\\"/monero-stator-mondial-drift-l\\\">Drift L stator</a> ve <a href=\\\"/monero-konjektor-mondial-drift-l\\\">Drift L konjektör</a> ürünlerine bakabilirsiniz.\"}},{\"id\":\"yk5oo0000o\",\"type\":\"paragraph\",\"data\":{\"text\":\"Soğuk ve yağışlı aylarda soketlerde oksitlenme, far, stop ve sinyallerin çalışması ile kontağın düzgün dönmesi ayrıca kontrol edilmelidir. Motosikleti uzun süre kullanmayacaksanız akü bakımını planlayın ve aracı kuru bir yerde koruyun.\"}},{\"id\":\"yk5oo0000p\",\"type\":\"header\",\"data\":{\"text\":\"Grenaj ve Gövde Parçalarında Seçim\",\"level\":2}},{\"id\":\"yk5oo0000q\",\"type\":\"paragraph\",\"data\":{\"text\":\"Devrilme veya küçük çarpmalardan sonra yalnızca görünen çiziğe değil, kırık tırnaklara, eksik vidalara ve titreşen kapaklara da bakın. Gevşek bir parça sürüşte ses yapar ve çevresindeki bağlantıları zorlayabilir. Sipariş verirken renk ile parçanın konumunu birlikte kontrol edin. Örneğin <a href=\\\"/benzin-depo-grenaj-takimi-siyah-mondial-drift-l\\\">siyah depo grenaj takımı</a> ile <a href=\\\"/arka-grenaj-takimi-siyah-mondial-drift-l\\\">siyah arka grenaj takımı</a> farklı bölgeler içindir. Rüzgâr ve görüş tarafında hasar varsa <a href=\\\"/monero-siperlik-cami-mondial-drift-l\\\">siperlik camını</a> da değerlendirebilirsiniz.\"}},{\"id\":\"yk5oo0000r\",\"type\":\"header\",\"data\":{\"text\":\"Pratik Kontrol Planı\",\"level\":2}},{\"id\":\"yk5oo0000s\",\"type\":\"table\",\"data\":{\"withHeadings\":true,\"content\":[[\"<b>Ne zaman?</b>\",\"<b>Kontrol edilecekler</b>\",\"<b>Uyarı işareti</b>\"],[\"Sürüşten önce\",\"Fren, lastik, aydınlatma, sinyal\",\"Yumuşak fren, sönen lamba\"],[\"Düzenli aralıklarla\",\"Yağ seviyesi, zincir, hortumlar\",\"Kaçak, ses, çatlak\"],[\"Kılavuzdaki bakım zamanında\",\"Yağ, filtre, buji, ayarlar\",\"Zor çalışma, düzensiz rölanti\"],[\"Uzun yol öncesi\",\"Balata, dişli, süspansiyon, bağlantılar\",\"Titreşim, aşınma, boşluk\"]]}},{\"id\":\"yk5oo0000t\",\"type\":\"paragraph\",\"data\":{\"text\":\"Bakım yaptırdığınızda tarih, kilometre ve değişen parçaları not edin. Bu kayıt bir sonraki bakımı planlamayı ve tekrarlayan arızaları fark etmeyi kolaylaştırır. İşleme başlarken şu sırayı izleyebilirsiniz:\"}},{\"id\":\"yk5oo0000u\",\"type\":\"list\",\"data\":{\"style\":\"ordered\",\"items\":[\"Belirtiyi ve ne zaman ortaya çıktığını not edin.\",\"Sorunlu bölgeyi kontrol ettirip arızayı doğrulayın.\",\"Parça adındaki modeli, konumu ve rengi karşılaştırın.\",\"Montajdan sonra güvenli bir alanda fren, aydınlatma ve kumandaları test edin.\"]}},{\"id\":\"yk5oo0000v\",\"type\":\"header\",\"data\":{\"text\":\"Sık Sorulan Sorular\",\"level\":2}},{\"id\":\"yk5oo0000w\",\"type\":\"header\",\"data\":{\"text\":\"Mondial Drift L'nin yağı ne zaman değiştirilmeli?\",\"level\":3}},{\"id\":\"yk5oo0000x\",\"type\":\"paragraph\",\"data\":{\"text\":\"Kesin aralık için aracınızın kullanım kılavuzuna ve servis kaydına bakın. Kısa mesafeli, yoğun trafikli veya tozlu kullanımda yağ seviyesini ve durumunu daha sık kontrol etmek faydalıdır.\"}},{\"id\":\"yk5oo0000y\",\"type\":\"header\",\"data\":{\"text\":\"150 cc için satılan parça 125 Drift L'ye takılır mı?\",\"level\":3}},{\"id\":\"yk5oo0000z\",\"type\":\"paragraph\",\"data\":{\"text\":\"Yalnızca ad benzerliğine güvenmeyin. Özellikle silindir, şanzıman ve dişli gibi parçalarda ürün adındaki model ve hacim bilgisini kontrol edin; emin değilseniz sipariş öncesinde danışın.\"}},{\"id\":\"yk5oo00010\",\"type\":\"header\",\"data\":{\"text\":\"Akü sürekli bitiyorsa önce ne yapılmalı?\",\"level\":3}},{\"id\":\"yk5oo00011\",\"type\":\"paragraph\",\"data\":{\"text\":\"Akünün durumu ve şarj sistemi ölçülmeli, soketler ile kablolar incelenmelidir. Ölçüm yapmadan stator veya konjektör değiştirmek sorunu çözmeyebilir.\"}},{\"id\":\"yk5oo00012\",\"type\":\"paragraph\",\"data\":{\"text\":\"Mondial Drift L'nizi düzenli kontrol etmek, ihtiyacınız olan parçayı zamanında ve doğru seçmenize yardımcı olur. Uyumluluk veya ürün seçimiyle ilgili sorularınız için <a href=\\\"/pages/iletisim\\\">Soydaş Motosiklet ile iletişime geçebilirsiniz</a>.\"}}],\"version\":\"2.28.2\"}",
+  "removedLinks": []
+}
